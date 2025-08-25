@@ -1,0 +1,2865 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PetPay - Dashboard</title>
+    <link rel="stylesheet" href="dashboard.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="dashboard-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="logo">
+                    <i class="fas fa-paw"></i>
+                    <span>PetPay</span>
+                </div>
+            </div>
+
+            <nav class="sidebar-nav">
+                <ul class="nav-list">
+                    <li class="nav-item active">
+                        <a href="#dashboard" class="nav-link" data-page="dashboard">
+                            <i class="fas fa-chart-line"></i>
+                            <span>Dashboard</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#lojas" class="nav-link" data-page="lojas">
+                            <i class="fas fa-store"></i>
+                            <span>Lojas</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#produtos" class="nav-link" data-page="produtos">
+                            <i class="fas fa-box"></i>
+                            <span>Produtos</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#vendas" class="nav-link" data-page="vendas">
+                            <i class="fas fa-shopping-cart"></i>
+                            <span>Vendas</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#resgates" class="nav-link" data-page="resgates">
+                            <i class="fas fa-gift"></i>
+                            <span>Resgates</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#caixa" class="nav-link" data-page="caixa">
+                            <i class="fas fa-cash-register"></i>
+                            <span>Caixa</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+
+            <div class="sidebar-footer">
+                <div class="user-profile">
+                    <div class="user-avatar">
+                        <i class="fas fa-user"></i>
+                    </div>
+                    <div class="user-info">
+                        <span class="user-name">Pet Shop Feliz</span>
+                        <span class="user-email">contato@petshopfeliz.com</span>
+                    </div>
+                    <button class="logout-btn">
+                        <i class="fas fa-sign-out-alt"></i>
+                    </button>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <header class="top-header">
+                <div class="header-left">
+                    <button class="sidebar-toggle">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                    <h1 class="page-title">Dashboard</h1>
+                </div>
+                <div class="header-right">
+                    <div class="search-bar">
+                        <i class="fas fa-search"></i>
+                        <input type="text" placeholder="Buscar...">
+                    </div>
+                    <button class="notifications-btn">
+                        <i class="fas fa-bell"></i>
+                        <span class="notification-badge">3</span>
+                    </button>
+                </div>
+            </header>
+
+            <!-- Dashboard Page -->
+            <div id="dashboard-page" class="page active">
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-dollar-sign"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3>R$ 12.450</h3>
+                            <p>Vendas do Mês</p>
+                            <span class="stat-change positive">+12%</span>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-shopping-bag"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3>234</h3>
+                            <p>Produtos Vendidos</p>
+                            <span class="stat-change positive">+8%</span>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-coins"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3>R$ 1.890</h3>
+                            <p>Cashback Gerado</p>
+                            <span class="stat-change positive">+15%</span>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3>156</h3>
+                            <p>Clientes Ativos</p>
+                            <span class="stat-change positive">+5%</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="dashboard-grid">
+                    <div class="dashboard-card">
+                        <div class="card-header">
+                            <h3>Vendas Recentes</h3>
+                            <a href="#vendas" class="view-all">Ver todas</a>
+                        </div>
+                        <div class="recent-sales">
+                            <div class="sale-item">
+                                <div class="sale-product">Ração Premium 15kg</div>
+                                <div class="sale-amount">R$ 89,90</div>
+                                <div class="sale-date">Hoje, 14:30</div>
+                            </div>
+                            <div class="sale-item">
+                                <div class="sale-product">Brinquedo Interativo</div>
+                                <div class="sale-amount">R$ 24,50</div>
+                                <div class="sale-date">Hoje, 13:15</div>
+                            </div>
+                            <div class="sale-item">
+                                <div class="sale-product">Shampoo Pet</div>
+                                <div class="sale-amount">R$ 15,90</div>
+                                <div class="sale-date">Ontem, 16:45</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="dashboard-card">
+                        <div class="card-header">
+                            <h3>Produtos em Destaque</h3>
+                            <a href="#produtos" class="view-all">Gerenciar</a>
+                        </div>
+                        <div class="featured-products">
+                            <div class="product-item">
+                                <div class="product-info">
+                                    <span class="product-name">Ração Super Premium</span>
+                                    <span class="product-stock">23 em estoque</span>
+                                </div>
+                                <div class="product-sales">45 vendas</div>
+                            </div>
+                            <div class="product-item">
+                                <div class="product-info">
+                                    <span class="product-name">Coleira LED</span>
+                                    <span class="product-stock">12 em estoque</span>
+                                </div>
+                                <div class="product-sales">28 vendas</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Lojas Page -->
+            <div id="lojas-page" class="page">
+                <div class="page-header">
+                    <h2>Gerenciar Lojas</h2>
+                    <button class="primary-btn" id="nova-loja-btn">
+                        <i class="fas fa-plus"></i>
+                        Nova Loja
+                    </button>
+                </div>
+
+                <!-- Lista de Lojas -->
+                <div class="lojas-grid" id="lojas-list">
+                    <div class="loja-card">
+                        <div class="loja-header">
+                            <div class="loja-icon">
+                                <i class="fas fa-store"></i>
+                            </div>
+                            <div class="loja-actions">
+                                <button class="action-btn edit-btn" title="Editar">
+                                    <i class="fas fa-edit"></i>
+                                </button>
+                                <button class="action-btn delete-btn" title="Excluir">
+                                    <i class="fas fa-trash"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="loja-info">
+                            <h3 class="loja-nome">Pet Shop Feliz</h3>
+                            <p class="loja-endereco">
+                                <i class="fas fa-map-marker-alt"></i>
+                                Rua das Flores, 123 - Centro, São Paulo - SP
+                            </p>
+                            <div class="loja-details">
+                                <span class="loja-cnpj">CNPJ: 12.345.678/0001-90</span>
+                                <span class="loja-whatsapp">
+                                    <i class="fas fa-whatsapp"></i>
+                                    (11) 99999-9999
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="loja-card">
+                        <div class="loja-header">
+                            <div class="loja-icon">
+                                <i class="fas fa-store"></i>
+                            </div>
+                            <div class="loja-actions">
+                                <button class="action-btn edit-btn" title="Editar">
+                                    <i class="fas fa-edit"></i>
+                                </button>
+                                <button class="action-btn delete-btn" title="Excluir">
+                                    <i class="fas fa-trash"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="loja-info">
+                            <h3 class="loja-nome">Vet Care Animal</h3>
+                            <p class="loja-endereco">
+                                <i class="fas fa-map-marker-alt"></i>
+                                Av. Paulista, 456 - Bela Vista, São Paulo - SP
+                            </p>
+                            <div class="loja-details">
+                                <span class="loja-cnpj">CNPJ: 98.765.432/0001-10</span>
+                                <span class="loja-whatsapp">
+                                    <i class="fas fa-whatsapp"></i>
+                                    (11) 88888-8888
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="loja-card">
+                        <div class="loja-header">
+                            <div class="loja-icon">
+                                <i class="fas fa-store"></i>
+                            </div>
+                            <div class="loja-actions">
+                                <button class="action-btn edit-btn" title="Editar">
+                                    <i class="fas fa-edit"></i>
+                                </button>
+                                <button class="action-btn delete-btn" title="Excluir">
+                                    <i class="fas fa-trash"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="loja-info">
+                            <h3 class="loja-nome">Mundo Animal</h3>
+                            <p class="loja-endereco">
+                                <i class="fas fa-map-marker-alt"></i>
+                                Rua Augusta, 789 - Consolação, São Paulo - SP
+                            </p>
+                            <div class="loja-details">
+                                <span class="loja-cnpj">CNPJ: 11.222.333/0001-44</span>
+                                <span class="loja-whatsapp">
+                                    <i class="fas fa-whatsapp"></i>
+                                    (11) 77777-7777
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Modal de Nova Loja -->
+                <div class="modal" id="nova-loja-modal">
+                    <div class="modal-overlay" id="modal-overlay"></div>
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h3>Nova Loja</h3>
+                            <button class="modal-close" id="close-modal">
+                                <i class="fas fa-times"></i>
+                            </button>
+                        </div>
+                        <form class="loja-form" id="loja-form">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="nome-loja">Nome da Loja *</label>
+                                    <input type="text" id="nome-loja" name="nome" placeholder="Ex: Pet Shop Feliz" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="cnpj-loja">CNPJ *</label>
+                                    <input type="text" id="cnpj-loja" name="cnpj" placeholder="00.000.000/0000-00" required>
+                                </div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="endereco-loja">Endereço Completo *</label>
+                                <input type="text" id="endereco-loja" name="endereco" placeholder="Rua, número, bairro, cidade - Estado" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="whatsapp-loja">WhatsApp *</label>
+                                <input type="tel" id="whatsapp-loja" name="whatsapp" placeholder="(00) 99999-9999" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="descricao-loja">Descrição</label>
+                                <textarea id="descricao-loja" name="descricao" placeholder="Descreva sua loja, especialidades, diferenciais..." rows="4"></textarea>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="capa-loja">Imagem de Capa</label>
+                                <div class="file-upload">
+                                    <input type="file" id="capa-loja" name="capa" accept="image/*">
+                                    <div class="file-upload-area">
+                                        <i class="fas fa-cloud-upload-alt"></i>
+                                        <p>Clique para selecionar ou arraste uma imagem</p>
+                                        <small>PNG, JPG até 5MB</small>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="form-actions">
+                                <button type="button" class="secondary-btn" id="cancel-btn">Cancelar</button>
+                                <button type="submit" class="primary-btn">
+                                    <i class="fas fa-save"></i>
+                                    Salvar Loja
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Produtos Page -->
+            <div id="produtos-page" class="page">
+                <div class="page-header">
+                    <h2>Gerenciar Produtos</h2>
+                    <div class="header-actions">
+                        <div class="loja-selector">
+                            <label for="select-loja-produtos">Selecione uma loja:</label>
+                            <select id="select-loja-produtos" class="loja-select">
+                                <option value="">Escolha uma loja...</option>
+                                <option value="1">Pet Shop Feliz</option>
+                                <option value="2">Vet Care Animal</option>
+                                <option value="3">Mundo Animal</option>
+                            </select>
+                        </div>
+                        <button class="primary-btn" id="novo-produto-btn" disabled>
+                            <i class="fas fa-plus"></i>
+                            Novo Produto
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Estado inicial - Nenhuma loja selecionada -->
+                <div class="no-loja-selected" id="no-loja-selected">
+                    <div class="empty-state">
+                        <i class="fas fa-store"></i>
+                        <h3>Selecione uma loja</h3>
+                        <p>Para visualizar e gerenciar produtos, primeiro selecione uma loja no menu acima.</p>
+                    </div>
+                </div>
+
+                <!-- Tabela de produtos -->
+                <div class="produtos-container" id="produtos-container" style="display: none;">
+                    <div class="produtos-header">
+                        <div class="produtos-stats">
+                            <div class="stat-item">
+                                <span class="stat-number" id="total-produtos">0</span>
+                                <span class="stat-label">Produtos</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number" id="produtos-ativos">0</span>
+                                <span class="stat-label">Ativos</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number" id="total-cashback-produtos">R$ 0</span>
+                                <span class="stat-label">Cashback Total</span>
+                            </div>
+                        </div>
+                        
+                        <div class="produtos-filters">
+                            <div class="search-produtos">
+                                <i class="fas fa-search"></i>
+                                <input type="text" id="search-produtos" placeholder="Buscar produtos...">
+                            </div>
+                            <select id="status-filter" class="filter-select">
+                                <option value="">Todos os status</option>
+                                <option value="ativo">Ativo</option>
+                                <option value="inativo">Inativo</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="produtos-table-container">
+                        <table class="produtos-table">
+                            <thead>
+                                <tr>
+                                    <th>Foto</th>
+                                    <th>SKU</th>
+                                    <th>Nome do Produto</th>
+                                    <th>Categoria</th>
+                                    <th>Preço</th>
+                                    <th>Estoque</th>
+                                    <th>% Cashback</th>
+                                    <th>Total Cashback</th>
+                                    <th>Status</th>
+                                    <th>Ações</th>
+                                </tr>
+                            </thead>
+                            <tbody id="produtos-tbody">
+                                <!-- Produtos serão inseridos aqui via JavaScript -->
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <!-- Estado vazio quando não há produtos -->
+                    <div class="empty-products" id="empty-products" style="display: none;">
+                        <div class="empty-state">
+                            <i class="fas fa-box-open"></i>
+                            <h3>Nenhum produto encontrado</h3>
+                            <p>Esta loja ainda não possui produtos cadastrados.</p>
+                            <button class="primary-btn" onclick="document.getElementById('novo-produto-btn').click()">
+                                <i class="fas fa-plus"></i>
+                                Cadastrar Primeiro Produto
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Modal de Novo Produto -->
+                <div class="modal" id="novo-produto-modal">
+                    <div class="modal-overlay" id="produto-modal-overlay"></div>
+                    <div class="modal-content modal-large">
+                        <div class="modal-header">
+                            <h3>Novo Produto</h3>
+                            <button class="modal-close" id="close-produto-modal">
+                                <i class="fas fa-times"></i>
+                            </button>
+                        </div>
+                        <form class="produto-form" id="produto-form">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="nome-produto">Nome do Produto *</label>
+                                    <input type="text" id="nome-produto" name="nome" placeholder="Ex: Ração Premium para Cães" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="sku-produto">SKU *</label>
+                                    <input type="text" id="sku-produto" name="sku" placeholder="Ex: RAC001" required>
+                                </div>
+                            </div>
+                            
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="categoria-produto">Categoria *</label>
+                                    <select id="categoria-produto" name="categoria" required>
+                                        <option value="">Selecione uma categoria</option>
+                                        <option value="racao">Ração</option>
+                                        <option value="brinquedos">Brinquedos</option>
+                                        <option value="higiene">Higiene</option>
+                                        <option value="acessorios">Acessórios</option>
+                                        <option value="medicamentos">Medicamentos</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label for="preco-produto">Preço (R$) *</label>
+                                    <input type="number" id="preco-produto" name="preco" placeholder="0,00" step="0.01" required>
+                                </div>
+                            </div>
+                            
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="estoque-produto">Estoque *</label>
+                                    <input type="number" id="estoque-produto" name="estoque" placeholder="0" min="0" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="cashback-produto">% Cashback *</label>
+                                    <input type="number" id="cashback-produto" name="cashback" placeholder="5" min="0" max="100" step="0.1" required>
+                                </div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="descricao-produto">Descrição</label>
+                                <textarea id="descricao-produto" name="descricao" placeholder="Descrição detalhada do produto..." rows="3"></textarea>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="foto-produto">Foto do Produto</label>
+                                <div class="file-upload">
+                                    <input type="file" id="foto-produto" name="foto" accept="image/*">
+                                    <div class="file-upload-area">
+                                        <i class="fas fa-camera"></i>
+                                        <p>Clique para selecionar uma foto</p>
+                                        <small>PNG, JPG até 5MB</small>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="form-actions">
+                                <button type="button" class="secondary-btn" id="cancel-produto-btn">Cancelar</button>
+                                <button type="submit" class="primary-btn">
+                                    <i class="fas fa-save"></i>
+                                    Salvar Produto
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Vendas Page -->
+            <div id="vendas-page" class="page">
+                <div class="page-header">
+                    <h2>Relatório de Vendas</h2>
+                    <div class="header-actions">
+                        <div class="loja-selector">
+                            <label for="select-loja-vendas">Loja:</label>
+                            <select id="select-loja-vendas" class="loja-select">
+                                <option value="">Selecione uma loja...</option>
+                                <option value="1">Pet Shop Feliz</option>
+                                <option value="2">Vet Care Animal</option>
+                                <option value="3">Mundo Animal</option>
+                            </select>
+                        </div>
+                        <div class="date-filter">
+                            <label for="data-inicio">Período:</label>
+                            <input type="date" id="data-inicio" class="date-input">
+                            <span>até</span>
+                            <input type="date" id="data-fim" class="date-input">
+                            <button class="filter-btn">Atualizar</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Estado inicial - Nenhuma loja selecionada -->
+                <div class="no-loja-selected" id="no-loja-vendas-selected">
+                    <div class="empty-state">
+                        <i class="fas fa-store"></i>
+                        <h3>Selecione uma loja</h3>
+                        <p>Para visualizar o relatório de vendas, primeiro selecione a loja desejada.</p>
+                    </div>
+                </div>
+
+                <div class="vendas-container" id="vendas-container" style="display: none;">
+                    
+                    <!-- Vendas Table -->
+                    <div class="table-container">
+                        <table class="vendas-table">
+                            <thead>
+                                <tr>
+                                    <th>ID</th>
+                                    <th>Data/Hora</th>
+                                    <th>Cliente</th>
+                                    <th>Itens</th>
+                                    <th>Subtotal</th>
+                                    <th>Desconto</th>
+                                    <th>Total</th>
+                                    <th>Cashback</th>
+                                    <th>Pagamento</th>
+                                    <th>Status</th>
+                                    <th>Ações</th>
+                                </tr>
+                            </thead>
+                            <tbody id="vendas-tbody">
+                                <!-- Vendas will be dynamically populated -->
+                            </tbody>
+                        </table>
+
+                        <!-- Empty state -->
+                        <div class="empty-vendas" id="empty-vendas" style="display: none;">
+                            <div class="empty-state">
+                                <i class="fas fa-shopping-cart"></i>
+                                <h3>Nenhuma venda encontrada</h3>
+                                <p>Não há vendas registradas para esta loja no período selecionado.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Modal - Detalhes da Venda -->
+            <div id="detalhes-venda-modal" class="modal">
+                <div class="modal-overlay" id="detalhes-venda-overlay"></div>
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h3>Detalhes da Venda</h3>
+                        <button class="close-btn" id="close-detalhes-venda">
+                            <i class="fas fa-times"></i>
+                        </button>
+                    </div>
+                    <div class="modal-body" id="venda-detalhes-content">
+                        <!-- Conteúdo será preenchido dinamicamente -->
+                    </div>
+                </div>
+            </div>
+
+            <!-- Modal - Cancelar Venda -->
+            <div id="cancelar-venda-modal" class="modal">
+                <div class="modal-overlay" id="cancelar-venda-overlay"></div>
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h3>Cancelar Venda</h3>
+                        <button class="close-btn" id="close-cancelar-venda">
+                            <i class="fas fa-times"></i>
+                        </button>
+                    </div>
+                    <div class="modal-body">
+                        <div class="cancelar-venda-content">
+                            <div class="warning-message">
+                                <i class="fas fa-exclamation-triangle"></i>
+                                <p>Tem certeza que deseja cancelar esta venda? Esta ação não pode ser desfeita.</p>
+                            </div>
+                            
+                            <div class="venda-resumo" id="cancelar-venda-resumo">
+                                <!-- Resumo da venda será preenchido dinamicamente -->
+                            </div>
+
+                            <div class="form-group">
+                                <label for="motivo-cancelamento">Motivo do cancelamento *</label>
+                                <textarea 
+                                    id="motivo-cancelamento" 
+                                    rows="3" 
+                                    placeholder="Descreva o motivo do cancelamento..."
+                                    required
+                                ></textarea>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" id="cancelar-cancelamento" class="btn-secondary">
+                            <i class="fas fa-times"></i>
+                            Voltar
+                        </button>
+                        <button type="button" id="confirmar-cancelamento" class="btn-danger">
+                            <i class="fas fa-ban"></i>
+                            Confirmar Cancelamento
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Resgates Page -->
+            <div id="resgates-page" class="page">
+                <div class="page-header">
+                    <h2>Resgates de Cashback</h2>
+                    <div class="header-actions">
+                        <button class="primary-btn" id="novo-resgate-btn">
+                            <i class="fas fa-plus"></i>
+                            Novo Resgate
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Token Validation Section -->
+                <div class="token-section" id="token-section">
+                    <div class="content-card">
+                        <div class="token-input-area">
+                            <h3>Validar Token de Resgate</h3>
+                            <p>Digite o token de cashback do cliente para iniciar o resgate:</p>
+                            
+                            <div class="token-form">
+                                <div class="token-input-group">
+                                    <input 
+                                        type="text" 
+                                        id="token-input" 
+                                        placeholder="Ex: CB-2025-ABCD1234" 
+                                        maxlength="20"
+                                        class="token-field"
+                                    >
+                                    <button type="button" id="validar-token-btn" class="primary-btn">
+                                        <i class="fas fa-check"></i>
+                                        Validar Token
+                                    </button>
+                                </div>
+                                <div class="token-help">
+                                    <small><i class="fas fa-info-circle"></i> O token deve ter o formato: CB-XXXX-XXXXXXXX</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Client Info & Cashback Available -->
+                <div class="resgate-info" id="resgate-info" style="display: none;">
+                    <div class="client-cashback-card">
+                        <div class="client-info">
+                            <div class="client-avatar">
+                                <i class="fas fa-user"></i>
+                            </div>
+                            <div class="client-details" id="client-details">
+                                <!-- Cliente info será preenchida aqui -->
+                            </div>
+                        </div>
+                        <div class="cashback-available">
+                            <div class="resgate-cashback-amount" id="cashback-amount">
+                                R$ 0,00
+                            </div>
+                            <p>Cashback Disponível</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Selection for Redemption -->
+                <div class="resgate-produtos" id="resgate-produtos" style="display: none;">
+                    <div class="content-card">
+                        <div class="resgate-produtos-header">
+                            <h3>Selecionar Produtos para Resgate</h3>
+                            <div class="resgate-search-produtos">
+                                <i class="fas fa-search"></i>
+                                <input type="text" id="search-produtos-resgate" placeholder="Buscar produtos...">
+                            </div>
+                        </div>
+
+                        <div class="produtos-grid" id="produtos-resgate-grid">
+                            <!-- Produtos serão carregados aqui -->
+                        </div>
+
+                        <!-- Carrinho de Resgate -->
+                        <div class="carrinho-resgate" id="carrinho-resgate" style="display: none;">
+                            <div class="carrinho-header">
+                                <h4><i class="fas fa-shopping-cart"></i> Produtos Selecionados</h4>
+                                <button type="button" id="limpar-carrinho" class="btn-text">
+                                    <i class="fas fa-trash"></i> Limpar
+                                </button>
+                            </div>
+                            <div class="carrinho-items" id="carrinho-items">
+                                <!-- Itens do carrinho aqui -->
+                            </div>
+                            <div class="carrinho-totals">
+                                <div class="total-linha">
+                                    <span>Total dos Produtos:</span>
+                                    <span id="total-produtos-resgate">R$ 0,00</span>
+                                </div>
+                                <div class="total-linha">
+                                    <span>Cashback Disponível:</span>
+                                    <span id="cashback-disponivel-carrinho">R$ 0,00</span>
+                                </div>
+                                <div class="total-linha final">
+                                    <span>Valor a Pagar:</span>
+                                    <span id="valor-a-pagar">R$ 0,00</span>
+                                </div>
+                            </div>
+                            <div class="carrinho-actions">
+                                <button type="button" id="cancelar-resgate" class="btn-secondary">
+                                    <i class="fas fa-times"></i>
+                                    Cancelar
+                                </button>
+                                <button type="button" id="finalizar-resgate" class="btn-success">
+                                    <i class="fas fa-gift"></i>
+                                    Finalizar Resgate
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Histórico de Resgates -->
+                <div class="historico-resgates">
+                    <div class="content-card">
+                        <div class="historico-header">
+                            <h3>Histórico de Resgates</h3>
+                            <div class="historico-filters">
+                                <select id="filtro-status-resgate" class="filter-select">
+                                    <option value="">Todos os status</option>
+                                    <option value="concluido">Concluído</option>
+                                    <option value="cancelado">Cancelado</option>
+                                </select>
+                                <input type="date" id="filtro-data-resgate" class="date-input">
+                            </div>
+                        </div>
+
+                        <div class="table-container">
+                            <table class="resgates-table">
+                                <thead>
+                                    <tr>
+                                        <th>ID</th>
+                                        <th>Data/Hora</th>
+                                        <th>Cliente</th>
+                                        <th>Token</th>
+                                        <th>Produtos</th>
+                                        <th>Cashback Usado</th>
+                                        <th>Status</th>
+                                        <th>Ações</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="resgates-tbody">
+                                    <!-- Histórico será carregado aqui -->
+                                </tbody>
+                            </table>
+
+                            <div class="empty-resgates" id="empty-resgates" style="display: none;">
+                                <div class="empty-state">
+                                    <i class="fas fa-gift"></i>
+                                    <h3>Nenhum resgate encontrado</h3>
+                                    <p>Ainda não foram realizados resgates de cashback.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Modal - Detalhes do Resgate -->
+            <div id="detalhes-resgate-modal" class="modal">
+                <div class="modal-overlay" id="detalhes-resgate-overlay"></div>
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h3>Detalhes do Resgate</h3>
+                        <button class="close-btn" id="close-detalhes-resgate">
+                            <i class="fas fa-times"></i>
+                        </button>
+                    </div>
+                    <div class="modal-body" id="resgate-detalhes-content">
+                        <!-- Conteúdo será preenchido dinamicamente -->
+                    </div>
+                </div>
+            </div>
+
+            <!-- Caixa Page -->
+            <div id="caixa-page" class="page">
+                <div class="page-header">
+                    <h2>Caixa - Registrar Venda</h2>
+                    <div class="header-actions">
+                        <div class="loja-selector">
+                            <label for="select-loja-caixa">Loja:</label>
+                            <select id="select-loja-caixa" class="loja-select">
+                                <option value="">Selecione uma loja...</option>
+                                <option value="1">Pet Shop Feliz</option>
+                                <option value="2">Vet Care Animal</option>
+                                <option value="3">Mundo Animal</option>
+                            </select>
+                        </div>
+                        <div class="caixa-info">
+                            <span class="operador">Operador: <strong>João Silva</strong></span>
+                            <span class="data-hora" id="data-hora"></span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Estado inicial - Nenhuma loja selecionada -->
+                <div class="no-loja-selected" id="no-loja-caixa-selected">
+                    <div class="empty-state">
+                        <i class="fas fa-store"></i>
+                        <h3>Selecione uma loja</h3>
+                        <p>Para realizar vendas, primeiro selecione a loja onde está operando o caixa.</p>
+                    </div>
+                </div>
+                
+                <div class="caixa-container" id="caixa-container" style="display: none;">
+                    <!-- Cliente Section -->
+                    <div class="caixa-section cliente-section">
+                        <div class="section-header">
+                            <h3><i class="fas fa-user"></i> Cliente</h3>
+                        </div>
+                        
+                        <div class="cliente-input">
+                            <div class="input-group">
+                                <label for="cpf-cliente">CPF do Cliente</label>
+                                <div class="input-wrapper">
+                                    <i class="fas fa-id-card"></i>
+                                    <input type="text" id="cpf-cliente" placeholder="000.000.000-00" maxlength="14">
+                                    <button type="button" id="buscar-cliente" class="search-btn">
+                                        <i class="fas fa-search"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="cliente-info" id="cliente-info" style="display: none;">
+                            <div class="cliente-dados">
+                                <div class="cliente-avatar">
+                                    <i class="fas fa-user"></i>
+                                </div>
+                                <div class="cliente-detalhes">
+                                    <h4 id="cliente-nome">-</h4>
+                                    <p id="cliente-email">-</p>
+                                    <div class="cliente-stats">
+                                        <span class="stat-item">
+                                            <i class="fas fa-shopping-bag"></i>
+                                            <span id="cliente-compras">0 compras</span>
+                                        </span>
+                                        <span class="stat-item">
+                                            <i class="fas fa-coins"></i>
+                                            <span id="cliente-cashback">R$ 0,00 disponível</span>
+                                        </span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Produtos Section -->
+                    <div class="caixa-section produtos-section">
+                        <div class="section-header">
+                            <h3><i class="fas fa-shopping-cart"></i> Produtos</h3>
+                            <button class="add-produto-btn" id="add-produto-btn">
+                                <i class="fas fa-plus"></i>
+                                Adicionar Produto
+                            </button>
+                        </div>
+                        
+                        <div class="produtos-venda">
+                            <div class="produtos-header">
+                                <span>Produto</span>
+                                <span>Qtd</span>
+                                <span>Valor Unit.</span>
+                                <span>Subtotal</span>
+                                <span>Cashback</span>
+                                <span>Ações</span>
+                            </div>
+                            
+                            <div class="produtos-list" id="produtos-list">
+                                <!-- Produtos serão adicionados aqui -->
+                            </div>
+                            
+                            <div class="empty-produtos" id="empty-produtos">
+                                <i class="fas fa-shopping-cart"></i>
+                                <p>Nenhum produto adicionado à venda</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Resumo Section -->
+                    <div class="caixa-section resumo-section">
+                        <div class="section-header">
+                            <h3><i class="fas fa-calculator"></i> Resumo da Venda</h3>
+                        </div>
+                        
+                        <div class="resumo-content">
+                            <div class="resumo-valores">
+                                <div class="valor-linha">
+                                    <span>Subtotal:</span>
+                                    <span id="subtotal-venda">R$ 0,00</span>
+                                </div>
+                                
+                                <div class="valor-linha desconto-input">
+                                    <label for="desconto-venda">Desconto:</label>
+                                    <div class="desconto-wrapper">
+                                        <div class="input-group-inline">
+                                            <input type="number" id="desconto-valor" placeholder="0,00" step="0.01" min="0">
+                                            <select id="desconto-tipo">
+                                                <option value="real">R$</option>
+                                                <option value="percent">%</option>
+                                            </select>
+                                        </div>
+                                        <span id="desconto-calculado">R$ 0,00</span>
+                                    </div>
+                                </div>
+                                
+                                <div class="valor-linha total">
+                                    <span>Total:</span>
+                                    <span id="total-venda">R$ 0,00</span>
+                                </div>
+                                
+                                <div class="valor-linha cashback">
+                                    <span>Cashback Gerado:</span>
+                                    <span id="cashback-gerado">R$ 0,00</span>
+                                </div>
+                            </div>
+                            
+                            <div class="forma-pagamento">
+                                <label for="forma-pagamento">Forma de Pagamento:</label>
+                                <select id="forma-pagamento">
+                                    <option value="dinheiro">Dinheiro</option>
+                                    <option value="cartao-debito">Cartão de Débito</option>
+                                    <option value="cartao-credito">Cartão de Crédito</option>
+                                    <option value="pix">PIX</option>
+                                </select>
+                            </div>
+                            
+                            <button class="finalizar-venda-btn" id="finalizar-venda-btn" disabled>
+                                <i class="fas fa-check"></i>
+                                Finalizar Venda
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Modal Adicionar Produto -->
+                <div class="modal" id="add-produto-modal">
+                    <div class="modal-overlay" id="add-produto-overlay"></div>
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h3>Adicionar Produto à Venda</h3>
+                            <button class="modal-close" id="close-add-produto">
+                                <i class="fas fa-times"></i>
+                            </button>
+                        </div>
+                        
+                        <div class="produto-search">
+                            <div class="search-input">
+                                <i class="fas fa-search"></i>
+                                <input type="text" id="search-produto-modal" placeholder="Buscar produto por nome ou SKU...">
+                            </div>
+                            
+                            <div class="produtos-disponiveis" id="produtos-disponiveis">
+                                <!-- Produtos disponíveis serão carregados aqui -->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Modal Finalizar Venda -->
+                <div class="modal" id="finalizar-venda-modal">
+                    <div class="modal-overlay" id="finalizar-venda-overlay"></div>
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h3>Confirmar Venda</h3>
+                            <button class="modal-close" id="close-finalizar-venda">
+                                <i class="fas fa-times"></i>
+                            </button>
+                        </div>
+                        
+                        <div class="confirmacao-venda">
+                            <div class="resumo-final">
+                                <h4>Resumo da Venda</h4>
+                                <div class="resumo-detalhes">
+                                    <p><strong>Loja:</strong> <span id="confirm-loja">-</span></p>
+                                    <p><strong>Cliente:</strong> <span id="confirm-cliente">-</span></p>
+                                    <p><strong>Total de Itens:</strong> <span id="confirm-itens">0</span></p>
+                                    <p><strong>Valor Total:</strong> <span id="confirm-total">R$ 0,00</span></p>
+                                    <p><strong>Cashback:</strong> <span id="confirm-cashback">R$ 0,00</span></p>
+                                    <p><strong>Pagamento:</strong> <span id="confirm-pagamento">-</span></p>
+                                </div>
+                            </div>
+                            
+                            <div class="confirmacao-actions">
+                                <button class="secondary-btn" id="cancelar-venda">Cancelar</button>
+                                <button class="primary-btn" id="confirmar-venda">
+                                    <i class="fas fa-check"></i>
+                                    Confirmar Venda
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>x
+            </div>
+        </main>
+    </div>
+
+    <script>
+        // Wait for DOM to be fully loaded
+        document.addEventListener('DOMContentLoaded', function() {
+            // Navigation functionality
+            const navLinks = document.querySelectorAll('.nav-link');
+            const pages = document.querySelectorAll('.page');
+            const pageTitle = document.querySelector('.page-title');
+            const sidebarToggle = document.querySelector('.sidebar-toggle');
+            const sidebar = document.querySelector('.sidebar');
+
+            // Page navigation
+            navLinks.forEach(link => {
+                link.addEventListener('click', (e) => {
+                    e.preventDefault();
+                    
+                    // Remove active class from all nav items
+                    navLinks.forEach(nav => nav.parentElement.classList.remove('active'));
+                    // Add active class to clicked nav item
+                    link.parentElement.classList.add('active');
+
+                    // Hide all pages
+                    pages.forEach(page => page.classList.remove('active'));
+                    
+                    // Show selected page
+                    const targetPage = link.getAttribute('data-page');
+                    const targetPageElement = document.getElementById(targetPage + '-page');
+                    if (targetPageElement) {
+                        targetPageElement.classList.add('active');
+                    }
+
+                    // Update page title
+                    const pageName = link.querySelector('span').textContent;
+                    pageTitle.textContent = pageName;
+                });
+            });
+
+            // Sidebar toggle for mobile
+            if (sidebarToggle) {
+                sidebarToggle.addEventListener('click', () => {
+                    sidebar.classList.toggle('mobile-open');
+                });
+            }
+
+            // Close sidebar when clicking outside on mobile
+            document.addEventListener('click', (e) => {
+                if (window.innerWidth <= 768 && !sidebar.contains(e.target) && !sidebarToggle.contains(e.target)) {
+                    sidebar.classList.remove('mobile-open');
+                }
+            });
+
+            // Logout functionality
+            const logoutBtn = document.querySelector('.logout-btn');
+            if (logoutBtn) {
+                logoutBtn.addEventListener('click', () => {
+                    if (confirm('Deseja realmente sair?')) {
+                        window.location.href = 'login.html';
+                    }
+                });
+            }
+        });
+
+        // Modal functionality for Nova Loja
+        const novaLojaBtn = document.getElementById('nova-loja-btn');
+        const novaLojaModal = document.getElementById('nova-loja-modal');
+        const closeModal = document.getElementById('close-modal');
+        const modalOverlay = document.getElementById('modal-overlay');
+        const cancelBtn = document.getElementById('cancel-btn');
+        const lojaForm = document.getElementById('loja-form');
+
+        // Open modal
+        novaLojaBtn.addEventListener('click', () => {
+            novaLojaModal.classList.add('active');
+            document.body.style.overflow = 'hidden';
+        });
+
+        // Close modal functions
+        const closeModalFunction = () => {
+            novaLojaModal.classList.remove('active');
+            document.body.style.overflow = 'auto';
+            lojaForm.reset();
+        };
+
+        closeModal.addEventListener('click', closeModalFunction);
+        modalOverlay.addEventListener('click', closeModalFunction);
+        cancelBtn.addEventListener('click', closeModalFunction);
+
+        // Close modal on ESC key
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && novaLojaModal.classList.contains('active')) {
+                closeModalFunction();
+            }
+        });
+
+        // Form submission
+        lojaForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            
+            // Get form data
+            const formData = new FormData(lojaForm);
+            const lojaData = {
+                nome: formData.get('nome'),
+                cnpj: formData.get('cnpj'),
+                endereco: formData.get('endereco'),
+                whatsapp: formData.get('whatsapp'),
+                descricao: formData.get('descricao'),
+                capa: formData.get('capa')
+            };
+
+            // Here you would normally send data to your backend
+            console.log('Nova loja cadastrada:', lojaData);
+            
+            // Show success message
+            alert('Loja cadastrada com sucesso!');
+            
+            // Close modal and reset form
+            closeModalFunction();
+            
+            // Add new store card to the grid (example)
+            addLojaCard(lojaData);
+        });
+
+        // Function to add new store card to the grid
+        function addLojaCard(lojaData) {
+            const lojasGrid = document.getElementById('lojas-list');
+            const novaLojaCard = document.createElement('div');
+            novaLojaCard.className = 'loja-card';
+            novaLojaCard.innerHTML = `
+                <div class="loja-header">
+                    <div class="loja-icon">
+                        <i class="fas fa-store"></i>
+                    </div>
+                    <div class="loja-actions">
+                        <button class="action-btn edit-btn" title="Editar">
+                            <i class="fas fa-edit"></i>
+                        </button>
+                        <button class="action-btn delete-btn" title="Excluir">
+                            <i class="fas fa-trash"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="loja-info">
+                    <h3 class="loja-nome">${lojaData.nome}</h3>
+                    <p class="loja-endereco">
+                        <i class="fas fa-map-marker-alt"></i>
+                        ${lojaData.endereco}
+                    </p>
+                    <div class="loja-details">
+                        <span class="loja-cnpj">CNPJ: ${lojaData.cnpj}</span>
+                        <span class="loja-whatsapp">
+                            <i class="fas fa-whatsapp"></i>
+                            ${lojaData.whatsapp}
+                        </span>
+                    </div>
+                </div>
+            `;
+            lojasGrid.appendChild(novaLojaCard);
+        }
+
+        // Format CNPJ input
+        document.getElementById('cnpj-loja').addEventListener('input', function(e) {
+            let value = e.target.value.replace(/\D/g, '');
+            value = value.replace(/^(\d{2})(\d{3})(\d{3})(\d{4})(\d{2})$/, '$1.$2.$3/$4-$5');
+            e.target.value = value;
+        });
+
+        // Format WhatsApp input
+        document.getElementById('whatsapp-loja').addEventListener('input', function(e) {
+            let value = e.target.value.replace(/\D/g, '');
+            value = value.replace(/^(\d{2})(\d{5})(\d{4})$/, '($1) $2-$3');
+            e.target.value = value;
+        });
+
+        // File upload feedback
+        document.getElementById('capa-loja').addEventListener('change', function(e) {
+            const file = e.target.files[0];
+            const uploadArea = document.querySelector('.file-upload-area p');
+            
+            if (file) {
+                uploadArea.textContent = `Arquivo selecionado: ${file.name}`;
+            } else {
+                uploadArea.textContent = 'Clique para selecionar ou arraste uma imagem';
+            }
+        });
+
+        // Produtos Page Functionality
+        const selectLojaPages = document.getElementById('select-loja-produtos');
+        const noLojaSelected = document.getElementById('no-loja-selected');
+        const produtosContainer = document.getElementById('produtos-container');
+        const novoProdutoBtn = document.getElementById('novo-produto-btn');
+        const emptyProducts = document.getElementById('empty-products');
+        const produtosTbody = document.getElementById('produtos-tbody');
+
+        // Sample products data
+        const produtosPorLoja = {
+            '1': [
+                {
+                    id: 1,
+                    sku: 'RAC001',
+                    nome: 'Ração Premium Golden para Cães Adultos',
+                    categoria: 'racao',
+                    preco: 89.90,
+                    estoque: 25,
+                    cashback: 5.0,
+                    status: 'ativo',
+                    foto: null
+                },
+                {
+                    id: 2,
+                    sku: 'BRI002',
+                    nome: 'Brinquedo Kong Classic',
+                    categoria: 'brinquedos',
+                    preco: 45.50,
+                    estoque: 8,
+                    cashback: 7.5,
+                    status: 'ativo',
+                    foto: null
+                },
+                {
+                    id: 3,
+                    sku: 'HIG003',
+                    nome: 'Shampoo Pet Society Pelos Longos',
+                    categoria: 'higiene',
+                    preco: 24.90,
+                    estoque: 15,
+                    cashback: 4.0,
+                    status: 'ativo',
+                    foto: null
+                }
+            ],
+            '2': [
+                {
+                    id: 4,
+                    sku: 'MED001',
+                    nome: 'Vermífugo Drontal Plus',
+                    categoria: 'medicamentos',
+                    preco: 32.50,
+                    estoque: 12,
+                    cashback: 3.0,
+                    status: 'ativo',
+                    foto: null
+                }
+            ],
+            '3': [
+                {
+                    id: 5,
+                    sku: 'ACC001',
+                    nome: 'Coleira LED Recarregável',
+                    categoria: 'acessorios',
+                    preco: 65.00,
+                    estoque: 20,
+                    cashback: 8.0,
+                    status: 'ativo',
+                    foto: null
+                }
+            ]
+        };
+
+        // Loja selection change
+        selectLojaPages.addEventListener('change', function() {
+            const lojaId = this.value;
+            
+            if (!lojaId) {
+                noLojaSelected.style.display = 'flex';
+                produtosContainer.style.display = 'none';
+                novoProdutoBtn.disabled = true;
+            } else {
+                noLojaSelected.style.display = 'none';
+                produtosContainer.style.display = 'block';
+                novoProdutoBtn.disabled = false;
+                
+                loadProdutos(lojaId);
+            }
+        });
+
+        // Load products for selected store
+        function loadProdutos(lojaId) {
+            const produtos = produtosPorLoja[lojaId] || [];
+            
+            if (produtos.length === 0) {
+                produtosTbody.innerHTML = '';
+                emptyProducts.style.display = 'flex';
+                updateProdutosStats(0, 0, 0);
+            } else {
+                emptyProducts.style.display = 'none';
+                renderProdutos(produtos);
+                updateProdutosStats(produtos);
+            }
+        }
+
+        // Render products in table
+        function renderProdutos(produtos) {
+            produtosTbody.innerHTML = produtos.map(produto => `
+                <tr>
+                    <td>
+                        ${produto.foto ? 
+                            `<img src="${produto.foto}" alt="${produto.nome}" class="produto-foto">` :
+                            `<div class="produto-foto-placeholder"><i class="fas fa-image"></i></div>`
+                        }
+                    </td>
+                    <td><span class="produto-sku">${produto.sku}</span></td>
+                    <td>
+                        <div class="produto-nome">${produto.nome}</div>
+                    </td>
+                    <td><span class="produto-categoria">${getCategoriaLabel(produto.categoria)}</span></td>
+                    <td><span class="produto-preco">R$ ${produto.preco.toFixed(2)}</span></td>
+                    <td>
+                        <span class="produto-estoque ${produto.estoque <= 10 ? 'estoque-baixo' : 'estoque-ok'}">
+                            ${produto.estoque} un
+                        </span>
+                    </td>
+                    <td><span class="produto-cashback">${produto.cashback}%</span></td>
+                    <td><span class="produto-cashback">R$ ${(produto.preco * produto.cashback / 100).toFixed(2)}</span></td>
+                    <td><span class="produto-status status-${produto.status}">${produto.status}</span></td>
+                    <td>
+                        <div class="table-actions">
+                            <button class="action-btn edit-btn" title="Editar" onclick="editProduto(${produto.id})">
+                                <i class="fas fa-edit"></i>
+                            </button>
+                            <button class="action-btn delete-btn" title="Excluir" onclick="deleteProduto(${produto.id})">
+                                <i class="fas fa-trash"></i>
+                            </button>
+                        </div>
+                    </td>
+                </tr>
+            `).join('');
+        }
+
+        // Update products statistics
+        function updateProdutosStats(produtos) {
+            if (typeof produtos === 'number') {
+                document.getElementById('total-produtos').textContent = produtos;
+                document.getElementById('produtos-ativos').textContent = produtos;
+                document.getElementById('total-cashback-produtos').textContent = 'R$ 0';
+                return;
+            }
+
+            const totalProdutos = produtos.length;
+            const produtosAtivos = produtos.filter(p => p.status === 'ativo').length;
+            const totalCashback = produtos.reduce((sum, p) => sum + (p.preco * p.cashback / 100), 0);
+
+            document.getElementById('total-produtos').textContent = totalProdutos;
+            document.getElementById('produtos-ativos').textContent = produtosAtivos;
+            document.getElementById('total-cashback-produtos').textContent = `R$ ${totalCashback.toFixed(2)}`;
+        }
+
+        // Get category label
+        function getCategoriaLabel(categoria) {
+            const labels = {
+                'racao': 'Ração',
+                'brinquedos': 'Brinquedos',
+                'higiene': 'Higiene',
+                'acessorios': 'Acessórios',
+                'medicamentos': 'Medicamentos'
+            };
+            return labels[categoria] || categoria;
+        }
+
+        // Product actions
+        function editProduto(id) {
+            alert(`Editar produto ID: ${id}`);
+        }
+
+        function deleteProduto(id) {
+            if (confirm('Deseja realmente excluir este produto?')) {
+                alert(`Produto ID: ${id} excluído`);
+            }
+        }
+
+        // Modal functionality for Novo Produto
+        const novoProdutoModal = document.getElementById('novo-produto-modal');
+        const closeProdutoModal = document.getElementById('close-produto-modal');
+        const produtoModalOverlay = document.getElementById('produto-modal-overlay');
+        const cancelProdutoBtn = document.getElementById('cancel-produto-btn');
+        const produtoForm = document.getElementById('produto-form');
+
+        // Open product modal
+        novoProdutoBtn.addEventListener('click', () => {
+            novoProdutoModal.classList.add('active');
+            document.body.style.overflow = 'hidden';
+        });
+
+        // Close product modal functions
+        const closeProdutoModalFunction = () => {
+            novoProdutoModal.classList.remove('active');
+            document.body.style.overflow = 'auto';
+            produtoForm.reset();
+        };
+
+        closeProdutoModal.addEventListener('click', closeProdutoModalFunction);
+        produtoModalOverlay.addEventListener('click', closeProdutoModalFunction);
+        cancelProdutoBtn.addEventListener('click', closeProdutoModalFunction);
+
+        // Product form submission
+        produtoForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            
+            const formData = new FormData(produtoForm);
+            const produtoData = {
+                nome: formData.get('nome'),
+                sku: formData.get('sku'),
+                categoria: formData.get('categoria'),
+                preco: parseFloat(formData.get('preco')),
+                estoque: parseInt(formData.get('estoque')),
+                cashback: parseFloat(formData.get('cashback')),
+                descricao: formData.get('descricao'),
+                foto: formData.get('foto')
+            };
+
+            console.log('Novo produto cadastrado:', produtoData);
+            alert('Produto cadastrado com sucesso!');
+            closeProdutoModalFunction();
+        });
+
+        // Search products
+        document.getElementById('search-produtos').addEventListener('input', function(e) {
+            const searchTerm = e.target.value.toLowerCase();
+            const rows = produtosTbody.querySelectorAll('tr');
+            
+            rows.forEach(row => {
+                const text = row.textContent.toLowerCase();
+                row.style.display = text.includes(searchTerm) ? '' : 'none';
+            });
+        });
+
+        // Filter by status
+        document.getElementById('status-filter').addEventListener('change', function(e) {
+            const status = e.target.value;
+            const rows = produtosTbody.querySelectorAll('tr');
+            
+            rows.forEach(row => {
+                if (!status) {
+                    row.style.display = '';
+                } else {
+                    const statusCell = row.querySelector('.produto-status');
+                    const hasStatus = statusCell && statusCell.classList.contains(`status-${status}`);
+                    row.style.display = hasStatus ? '' : 'none';
+                }
+            });
+        });
+
+        // Caixa Page Functionality
+        let vendaAtual = {
+            cliente: null,
+            produtos: [],
+            subtotal: 0,
+            desconto: 0,
+            total: 0,
+            cashback: 0,
+            loja: null
+        };
+
+        // Caixa loja selection
+        const selectLojaCaixa = document.getElementById('select-loja-caixa');
+        const noLojaCaixaSelected = document.getElementById('no-loja-caixa-selected');
+        const caixaContainer = document.getElementById('caixa-container');
+
+        selectLojaCaixa.addEventListener('change', function() {
+            const lojaId = this.value;
+            
+            if (!lojaId) {
+                noLojaCaixaSelected.style.display = 'flex';
+                caixaContainer.style.display = 'none';
+                vendaAtual.loja = null;
+            } else {
+                noLojaCaixaSelected.style.display = 'none';
+                caixaContainer.style.display = 'grid';
+                
+                // Set selected store
+                const lojas = {
+                    '1': 'Pet Shop Feliz',
+                    '2': 'Vet Care Animal', 
+                    '3': 'Mundo Animal'
+                };
+                vendaAtual.loja = {
+                    id: lojaId,
+                    nome: lojas[lojaId]
+                };
+                
+                // Reset current sale when changing store
+                resetVenda();
+            }
+        });
+
+        // Reset sale function
+        function resetVenda() {
+            vendaAtual.cliente = null;
+            vendaAtual.produtos = [];
+            vendaAtual.subtotal = 0;
+            vendaAtual.desconto = 0;
+            vendaAtual.total = 0;
+            vendaAtual.cashback = 0;
+            
+            // Reset UI
+            document.getElementById('cpf-cliente').value = '';
+            document.getElementById('cliente-info').style.display = 'none';
+            document.getElementById('desconto-valor').value = '';
+            document.getElementById('forma-pagamento').selectedIndex = 0;
+            document.getElementById('finalizar-venda-btn').disabled = true;
+            
+            updateVendaDisplay();
+        }
+
+        // Sample clients data
+        const clientesDB = {
+            '12345678901': {
+                nome: 'Maria Silva',
+                email: 'maria@email.com',
+                cpf: '123.456.789-01',
+                compras: 15,
+                cashbackDisponivel: 45.80
+            },
+            '98765432100': {
+                nome: 'João Santos',
+                email: 'joao@email.com',
+                cpf: '987.654.321-00',
+                compras: 8,
+                cashbackDisponivel: 23.50
+            }
+        };
+
+        // Sample products for caixa (organized by store)
+        const produtosPorLojaCaixa = {
+            '1': [
+                { id: 1, nome: 'Ração Premium Golden', sku: 'RAC001', preco: 89.90, cashback: 5.0, estoque: 25 },
+                { id: 2, nome: 'Brinquedo Kong Classic', sku: 'BRI002', preco: 45.50, cashback: 7.5, estoque: 8 },
+                { id: 3, nome: 'Shampoo Pet Society', sku: 'HIG003', preco: 24.90, cashback: 4.0, estoque: 15 }
+            ],
+            '2': [
+                { id: 4, nome: 'Vermífugo Drontal Plus', sku: 'MED001', preco: 32.50, cashback: 3.0, estoque: 12 },
+                { id: 5, nome: 'Antibiótico Pet', sku: 'MED002', preco: 48.90, cashback: 4.5, estoque: 8 }
+            ],
+            '3': [
+                { id: 6, nome: 'Coleira LED Recarregável', sku: 'ACC001', preco: 65.00, cashback: 8.0, estoque: 20 },
+                { id: 7, nome: 'Cama Pet Conforto', sku: 'ACC002', preco: 120.00, cashback: 6.0, estoque: 5 }
+            ]
+        };
+
+        // Get products for current store
+        function getProdutosDaLoja() {
+            if (!vendaAtual.loja) return [];
+            return produtosPorLojaCaixa[vendaAtual.loja.id] || [];
+        }
+
+        // Update date/time
+        function updateDateTime() {
+            const now = new Date();
+            const dateStr = now.toLocaleDateString('pt-BR');
+            const timeStr = now.toLocaleTimeString('pt-BR');
+            document.getElementById('data-hora').textContent = `${dateStr} ${timeStr}`;
+        }
+
+        updateDateTime();
+        setInterval(updateDateTime, 60000);
+
+        // Format CPF input
+        const cpfInput = document.getElementById('cpf-cliente');
+        cpfInput.addEventListener('input', function(e) {
+            let value = e.target.value.replace(/\D/g, '');
+            value = value.replace(/^(\d{3})(\d{3})(\d{3})(\d{2})$/, '$1.$2.$3-$4');
+            e.target.value = value;
+        });
+
+        // Search client
+        document.getElementById('buscar-cliente').addEventListener('click', function() {
+            const cpf = cpfInput.value.replace(/\D/g, '');
+            const cliente = clientesDB[cpf];
+            
+            if (cliente) {
+                vendaAtual.cliente = cliente;
+                showClienteInfo(cliente);
+                document.getElementById('finalizar-venda-btn').disabled = vendaAtual.produtos.length === 0;
+            } else {
+                alert('Cliente não encontrado. Deseja cadastrar um novo cliente?');
+                document.getElementById('cliente-info').style.display = 'none';
+                vendaAtual.cliente = null;
+                document.getElementById('finalizar-venda-btn').disabled = true;
+            }
+        });
+
+        // Show client info
+        function showClienteInfo(cliente) {
+            document.getElementById('cliente-nome').textContent = cliente.nome;
+            document.getElementById('cliente-email').textContent = cliente.email;
+            document.getElementById('cliente-compras').textContent = `${cliente.compras} compras`;
+            document.getElementById('cliente-cashback').textContent = `R$ ${cliente.cashbackDisponivel.toFixed(2)} disponível`;
+            document.getElementById('cliente-info').style.display = 'block';
+        }
+
+        // Add product modal
+        const addProdutoBtn = document.getElementById('add-produto-btn');
+        const addProdutoModal = document.getElementById('add-produto-modal');
+        const closeAddProduto = document.getElementById('close-add-produto');
+        const addProdutoOverlay = document.getElementById('add-produto-overlay');
+        const produtosDisponiveis = document.getElementById('produtos-disponiveis');
+
+        addProdutoBtn.addEventListener('click', () => {
+            addProdutoModal.classList.add('active');
+            document.body.style.overflow = 'hidden';
+            loadProdutosDisponiveis();
+        });
+
+        const closeAddProdutoModal = () => {
+            addProdutoModal.classList.remove('active');
+            document.body.style.overflow = 'auto';
+        };
+
+        closeAddProduto.addEventListener('click', closeAddProdutoModal);
+        addProdutoOverlay.addEventListener('click', closeAddProdutoModal);
+
+        // Load available products
+        function loadProdutosDisponiveis(filter = '') {
+            const produtosDaLoja = getProdutosDaLoja();
+            const filteredProdutos = produtosDaLoja.filter(p => 
+                p.nome.toLowerCase().includes(filter.toLowerCase()) ||
+                p.sku.toLowerCase().includes(filter.toLowerCase())
+            );
+
+            if (filteredProdutos.length === 0) {
+                produtosDisponiveis.innerHTML = `
+                    <div class="empty-state" style="padding: 40px 20px;">
+                        <i class="fas fa-box-open" style="font-size: 48px; color: #d1d5db; margin-bottom: 16px;"></i>
+                        <h4 style="color: #6b7280; margin-bottom: 8px;">Nenhum produto encontrado</h4>
+                        <p style="color: #9ca3af; font-size: 14px;">
+                            ${filter ? 'Tente uma busca diferente' : 'Esta loja não possui produtos cadastrados'}
+                        </p>
+                    </div>
+                `;
+                return;
+            }
+
+            produtosDisponiveis.innerHTML = filteredProdutos.map(produto => `
+                <div class="produto-disponivel" onclick="adicionarProdutoVenda(${produto.id})">
+                    <div class="produto-disponivel-foto-placeholder" style="width: 50px; height: 50px; background: #f3f4f6; border-radius: 8px; display: flex; align-items: center; justify-content: center; color: #9ca3af; border: 2px solid #e5e7eb;">
+                        <i class="fas fa-box"></i>
+                    </div>
+                    <div class="produto-disponivel-info">
+                        <div class="produto-disponivel-nome">${produto.nome}</div>
+                        <div class="produto-disponivel-detalhes">
+                            <span>SKU: ${produto.sku}</span>
+                            <span>Estoque: ${produto.estoque}</span>
+                            <span>Cashback: ${produto.cashback}%</span>
+                        </div>
+                    </div>
+                    <div class="produto-disponivel-preco">R$ ${produto.preco.toFixed(2)}</div>
+                </div>
+            `).join('');
+        }
+
+        // Search products
+        document.getElementById('search-produto-modal').addEventListener('input', function(e) {
+            loadProdutosDisponiveis(e.target.value);
+        });
+
+        // Add product to sale
+        function adicionarProdutoVenda(produtoId) {
+            const produtosDaLoja = getProdutosDaLoja();
+            const produto = produtosDaLoja.find(p => p.id === produtoId);
+            if (!produto) return;
+
+            const existingItem = vendaAtual.produtos.find(p => p.id === produtoId);
+            
+            if (existingItem) {
+                existingItem.quantidade++;
+            } else {
+                vendaAtual.produtos.push({
+                    ...produto,
+                    quantidade: 1
+                });
+            }
+
+            updateVendaDisplay();
+            closeAddProdutoModal();
+            
+            if (vendaAtual.cliente) {
+                document.getElementById('finalizar-venda-btn').disabled = false;
+            }
+        }
+
+        // Update sale display
+        function updateVendaDisplay() {
+            const produtosList = document.getElementById('produtos-list');
+            const emptyProdutos = document.getElementById('empty-produtos');
+            
+            if (vendaAtual.produtos.length === 0) {
+                produtosList.style.display = 'none';
+                emptyProdutos.style.display = 'block';
+            } else {
+                produtosList.style.display = 'block';
+                emptyProdutos.style.display = 'none';
+                
+                produtosList.innerHTML = vendaAtual.produtos.map(produto => `
+                    <div class="produto-item">
+                        <div class="produto-info">
+                            <div class="produto-nome-item">${produto.nome}</div>
+                            <div class="produto-sku-item">${produto.sku}</div>
+                        </div>
+                        <div class="produto-qtd">
+                            <button class="qtd-btn" onclick="alterarQuantidade(${produto.id}, -1)">-</button>
+                            <input type="number" class="qtd-input" value="${produto.quantidade}" 
+                                   onchange="alterarQuantidadeInput(${produto.id}, this.value)" min="1">
+                            <button class="qtd-btn" onclick="alterarQuantidade(${produto.id}, 1)">+</button>
+                        </div>
+                        <div class="valor-unit">R$ ${produto.preco.toFixed(2)}</div>
+                        <div class="subtotal-item">R$ ${(produto.preco * produto.quantidade).toFixed(2)}</div>
+                        <div class="cashback-item">R$ ${(produto.preco * produto.quantidade * produto.cashback / 100).toFixed(2)}</div>
+                        <button class="remove-produto" onclick="removerProduto(${produto.id})">
+                            <i class="fas fa-trash"></i>
+                        </button>
+                    </div>
+                `).join('');
+            }
+            
+            calcularTotais();
+        }
+
+        // Change quantity
+        function alterarQuantidade(produtoId, delta) {
+            const produto = vendaAtual.produtos.find(p => p.id === produtoId);
+            if (produto) {
+                produto.quantidade = Math.max(1, produto.quantidade + delta);
+                updateVendaDisplay();
+            }
+        }
+
+        function alterarQuantidadeInput(produtoId, novaQuantidade) {
+            const produto = vendaAtual.produtos.find(p => p.id === produtoId);
+            if (produto) {
+                produto.quantidade = Math.max(1, parseInt(novaQuantidade) || 1);
+                updateVendaDisplay();
+            }
+        }
+
+        // Remove product
+        function removerProduto(produtoId) {
+            vendaAtual.produtos = vendaAtual.produtos.filter(p => p.id !== produtoId);
+            updateVendaDisplay();
+            
+            if (vendaAtual.produtos.length === 0) {
+                document.getElementById('finalizar-venda-btn').disabled = true;
+            }
+        }
+
+        // Calculate totals
+        function calcularTotais() {
+            vendaAtual.subtotal = vendaAtual.produtos.reduce((sum, p) => sum + (p.preco * p.quantidade), 0);
+            vendaAtual.cashback = vendaAtual.produtos.reduce((sum, p) => sum + (p.preco * p.quantidade * p.cashback / 100), 0);
+            
+            // Calculate discount
+            const descontoValor = parseFloat(document.getElementById('desconto-valor').value) || 0;
+            const descontoTipo = document.getElementById('desconto-tipo').value;
+            
+            if (descontoTipo === 'percent') {
+                vendaAtual.desconto = vendaAtual.subtotal * (descontoValor / 100);
+            } else {
+                vendaAtual.desconto = descontoValor;
+            }
+            
+            vendaAtual.total = Math.max(0, vendaAtual.subtotal - vendaAtual.desconto);
+            
+            // Update display
+            document.getElementById('subtotal-venda').textContent = `R$ ${vendaAtual.subtotal.toFixed(2)}`;
+            document.getElementById('desconto-calculado').textContent = `R$ ${vendaAtual.desconto.toFixed(2)}`;
+            document.getElementById('total-venda').textContent = `R$ ${vendaAtual.total.toFixed(2)}`;
+            document.getElementById('cashback-gerado').textContent = `R$ ${vendaAtual.cashback.toFixed(2)}`;
+        }
+
+        // Discount inputs
+        document.getElementById('desconto-valor').addEventListener('input', calcularTotais);
+        document.getElementById('desconto-tipo').addEventListener('change', calcularTotais);
+
+        // Finalize sale modal
+        const finalizarVendaBtn = document.getElementById('finalizar-venda-btn');
+        const finalizarVendaModal = document.getElementById('finalizar-venda-modal');
+        const closeFinalizarVenda = document.getElementById('close-finalizar-venda');
+        const finalizarVendaOverlay = document.getElementById('finalizar-venda-overlay');
+        const cancelarVenda = document.getElementById('cancelar-venda');
+        const confirmarVenda = document.getElementById('confirmar-venda');
+
+        finalizarVendaBtn.addEventListener('click', () => {
+            if (!vendaAtual.cliente || vendaAtual.produtos.length === 0 || !vendaAtual.loja) return;
+            
+            // Update confirmation modal
+            document.getElementById('confirm-loja').textContent = vendaAtual.loja.nome;
+            document.getElementById('confirm-cliente').textContent = vendaAtual.cliente.nome;
+            document.getElementById('confirm-itens').textContent = vendaAtual.produtos.reduce((sum, p) => sum + p.quantidade, 0);
+            document.getElementById('confirm-total').textContent = `R$ ${vendaAtual.total.toFixed(2)}`;
+            document.getElementById('confirm-cashback').textContent = `R$ ${vendaAtual.cashback.toFixed(2)}`;
+            document.getElementById('confirm-pagamento').textContent = document.getElementById('forma-pagamento').options[document.getElementById('forma-pagamento').selectedIndex].text;
+            
+            finalizarVendaModal.classList.add('active');
+            document.body.style.overflow = 'hidden';
+        });
+
+        const closeFinalizarVendaModal = () => {
+            finalizarVendaModal.classList.remove('active');
+            document.body.style.overflow = 'auto';
+        };
+
+        closeFinalizarVenda.addEventListener('click', closeFinalizarVendaModal);
+        finalizarVendaOverlay.addEventListener('click', closeFinalizarVendaModal);
+        cancelarVenda.addEventListener('click', closeFinalizarVendaModal);
+
+        // Confirm sale
+        confirmarVenda.addEventListener('click', () => {
+            // Here you would send the sale data to your backend
+            const vendaCompleta = {
+                ...vendaAtual,
+                dataHora: new Date().toISOString(),
+                operador: 'João Silva',
+                formaPagamento: document.getElementById('forma-pagamento').value
+            };
+            
+            console.log('Venda finalizada:', vendaCompleta);
+            
+            alert(`Venda realizada com sucesso!\nLoja: ${vendaAtual.loja.nome}\nCliente: ${vendaAtual.cliente.nome}\nTotal: R$ ${vendaAtual.total.toFixed(2)}\nCashback: R$ ${vendaAtual.cashback.toFixed(2)}`);
+            
+            // Reset sale
+            resetVenda();
+            closeFinalizarVendaModal();
+        });
+
+        // ============================================
+        // VENDAS PAGE FUNCTIONALITY
+        // ============================================
+        
+        const selectLojaVendas = document.getElementById('select-loja-vendas');
+        const noLojaVendasSelected = document.getElementById('no-loja-vendas-selected');
+        const vendasContainer = document.getElementById('vendas-container');
+        const vendasTbody = document.getElementById('vendas-tbody');
+        const emptyVendas = document.getElementById('empty-vendas');
+
+        // Sample sales data by store
+        const vendasPorLoja = {
+            '1': [
+                {
+                    id: 'V001',
+                    data: '2025-08-25 14:30:00',
+                    cliente: { nome: 'Maria Silva', cpf: '123.456.789-01' },
+                    produtos: [
+                        { nome: 'Ração Premium Golden', sku: 'RAC001', quantidade: 2, preco: 89.90, cashback: 5.0 },
+                        { nome: 'Brinquedo Kong Classic', sku: 'BRI002', quantidade: 1, preco: 45.50, cashback: 7.5 }
+                    ],
+                    subtotal: 225.30,
+                    desconto: 15.00,
+                    total: 210.30,
+                    cashback: 12.44,
+                    formaPagamento: 'cartao-credito',
+                    status: 'concluida',
+                    operador: 'João Silva'
+                },
+                {
+                    id: 'V002',
+                    data: '2025-08-25 13:15:00',
+                    cliente: { nome: 'João Santos', cpf: '987.654.321-00' },
+                    produtos: [
+                        { nome: 'Shampoo Pet Society', sku: 'HIG003', quantidade: 3, preco: 24.90, cashback: 4.0 }
+                    ],
+                    subtotal: 74.70,
+                    desconto: 0,
+                    total: 74.70,
+                    cashback: 2.99,
+                    formaPagamento: 'pix',
+                    status: 'concluida',
+                    operador: 'Maria Costa'
+                },
+                {
+                    id: 'V003',
+                    data: '2025-08-24 16:45:00',
+                    cliente: { nome: 'Ana Oliveira', cpf: '456.789.123-45' },
+                    produtos: [
+                        { nome: 'Ração Premium Golden', sku: 'RAC001', quantidade: 1, preco: 89.90, cashback: 5.0 }
+                    ],
+                    subtotal: 89.90,
+                    desconto: 5.00,
+                    total: 84.90,
+                    cashback: 4.50,
+                    formaPagamento: 'dinheiro',
+                    status: 'cancelada',
+                    motivoCancelamento: 'Cliente desistiu da compra',
+                    operador: 'Pedro Silva'
+                }
+            ],
+            '2': [
+                {
+                    id: 'V004',
+                    data: '2025-08-25 10:20:00',
+                    cliente: { nome: 'Carlos Lima', cpf: '321.654.987-10' },
+                    produtos: [
+                        { nome: 'Vermífugo Drontal Plus', sku: 'MED001', quantidade: 2, preco: 32.50, cashback: 3.0 }
+                    ],
+                    subtotal: 65.00,
+                    desconto: 0,
+                    total: 65.00,
+                    cashback: 1.95,
+                    formaPagamento: 'cartao-debito',
+                    status: 'concluida',
+                    operador: 'Ana Medeiros'
+                }
+            ],
+            '3': [
+                {
+                    id: 'V005',
+                    data: '2025-08-25 09:30:00',
+                    cliente: { nome: 'Lucia Fernandes', cpf: '159.753.486-20' },
+                    produtos: [
+                        { nome: 'Coleira LED Recarregável', sku: 'ACC001', quantidade: 1, preco: 65.00, cashback: 8.0 },
+                        { nome: 'Cama Pet Conforto', sku: 'ACC002', quantidade: 1, preco: 120.00, cashback: 6.0 }
+                    ],
+                    subtotal: 185.00,
+                    desconto: 20.00,
+                    total: 165.00,
+                    cashback: 14.80,
+                    formaPagamento: 'pix',
+                    status: 'concluida',
+                    operador: 'Roberto Santos'
+                }
+            ]
+        };
+
+        let currentVendasData = [];
+
+        // Store selection change
+        if (selectLojaVendas) {
+            selectLojaVendas.addEventListener('change', function() {
+                const lojaId = this.value;
+                
+                if (!lojaId) {
+                    noLojaVendasSelected.style.display = 'flex';
+                    vendasContainer.style.display = 'none';
+                } else {
+                    noLojaVendasSelected.style.display = 'none';
+                    vendasContainer.style.display = 'flex';
+                    
+                    loadVendasDaLoja(lojaId);
+                }
+            });
+        }
+
+        // Load sales for selected store
+        function loadVendasDaLoja(lojaId) {
+            const vendas = vendasPorLoja[lojaId] || [];
+            currentVendasData = vendas;
+            
+            if (vendas.length === 0) {
+                vendasTbody.innerHTML = '';
+                emptyVendas.style.display = 'flex';
+                updateVendasStats([]);
+            } else {
+                emptyVendas.style.display = 'none';
+                renderVendas(vendas);
+                updateVendasStats(vendas);
+            }
+        }
+
+        // Render sales in table
+        function renderVendas(vendas) {
+            if (!vendasTbody) return;
+            
+            vendasTbody.innerHTML = vendas.map(venda => `
+                <tr>
+                    <td><span class="venda-id">${venda.id}</span></td>
+                    <td><span class="venda-data">${formatDateTime(venda.data)}</span></td>
+                    <td><span class="venda-cliente">${venda.cliente.nome}</span></td>
+                    <td><span class="venda-itens">${getTotalItens(venda.produtos)} itens</span></td>
+                    <td><span class="venda-valor">R$ ${venda.subtotal.toFixed(2)}</span></td>
+                    <td><span class="venda-desconto">${venda.desconto > 0 ? `-R$ ${venda.desconto.toFixed(2)}` : '-'}</span></td>
+                    <td><span class="venda-total">R$ ${venda.total.toFixed(2)}</span></td>
+                    <td><span class="venda-cashback">R$ ${venda.cashback.toFixed(2)}</span></td>
+                    <td><span class="venda-pagamento pagamento-${venda.formaPagamento}">${getFormaPagamentoLabel(venda.formaPagamento)}</span></td>
+                    <td><span class="venda-status status-${venda.status}">${venda.status}</span></td>
+                    <td>
+                        <div class="venda-actions">
+                            <button class="view-btn" onclick="visualizarVenda('${venda.id}')" title="Ver detalhes">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                            <button class="edit-venda-btn" onclick="editarVenda('${venda.id}')" title="Editar" ${venda.status === 'cancelada' ? 'disabled' : ''}>
+                                <i class="fas fa-edit"></i>
+                            </button>
+                            <button class="cancel-venda-btn" onclick="cancelarVenda('${venda.id}')" title="Cancelar" ${venda.status === 'cancelada' ? 'disabled' : ''}>
+                                <i class="fas fa-ban"></i>
+                            </button>
+                        </div>
+                    </td>
+                </tr>
+            `).join('');
+        }
+
+        // Update sales statistics
+        function updateVendasStats(vendas) {
+            const vendasConcluidas = vendas.filter(v => v.status === 'concluida');
+            const totalVendas = vendasConcluidas.length;
+            const totalFaturamento = vendasConcluidas.reduce((sum, v) => sum + v.total, 0);
+            const totalCashback = vendasConcluidas.reduce((sum, v) => sum + v.cashback, 0);
+            const ticketMedio = totalVendas > 0 ? totalFaturamento / totalVendas : 0;
+
+            const totalVendasCount = document.getElementById('total-vendas-count');
+            const totalVendasValor = document.getElementById('total-vendas-valor');
+            const totalCashbackVendas = document.getElementById('total-cashback-vendas');
+            const ticketMedioElement = document.getElementById('ticket-medio');
+
+            if (totalVendasCount) totalVendasCount.textContent = totalVendas;
+            if (totalVendasValor) totalVendasValor.textContent = `R$ ${totalFaturamento.toFixed(2)}`;
+            if (totalCashbackVendas) totalCashbackVendas.textContent = `R$ ${totalCashback.toFixed(2)}`;
+            if (ticketMedioElement) ticketMedioElement.textContent = `R$ ${ticketMedio.toFixed(2)}`;
+        }
+
+        // Helper functions for vendas
+        function formatDateTime(dateString) {
+            const date = new Date(dateString);
+            return `${date.toLocaleDateString('pt-BR')} ${date.toLocaleTimeString('pt-BR', { hour: '2-digit', minute: '2-digit' })}`;
+        }
+
+        function getTotalItens(produtos) {
+            return produtos.reduce((sum, p) => sum + p.quantidade, 0);
+        }
+
+        function getFormaPagamentoLabel(forma) {
+            const labels = {
+                'dinheiro': 'Dinheiro',
+                'cartao-debito': 'C. Débito',
+                'cartao-credito': 'C. Crédito',
+                'pix': 'PIX'
+            };
+            return labels[forma] || forma;
+        }
+
+        // Search functionality for vendas
+        const searchVendas = document.getElementById('search-vendas');
+        if (searchVendas) {
+            searchVendas.addEventListener('input', function(e) {
+                const searchTerm = e.target.value.toLowerCase();
+                const rows = vendasTbody ? vendasTbody.querySelectorAll('tr') : [];
+                
+                rows.forEach(row => {
+                    const text = row.textContent.toLowerCase();
+                    row.style.display = text.includes(searchTerm) ? '' : 'none';
+                });
+            });
+        }
+
+        // Filter by status
+        const statusVendaFilter = document.getElementById('status-venda-filter');
+        if (statusVendaFilter) {
+            statusVendaFilter.addEventListener('change', function(e) {
+                filterVendas();
+            });
+        }
+
+        // Filter by payment method
+        const formaPagamentoFilter = document.getElementById('forma-pagamento-filter');
+        if (formaPagamentoFilter) {
+            formaPagamentoFilter.addEventListener('change', function(e) {
+                filterVendas();
+            });
+        }
+
+        function filterVendas() {
+            const statusFilter = statusVendaFilter ? statusVendaFilter.value : '';
+            const pagamentoFilter = formaPagamentoFilter ? formaPagamentoFilter.value : '';
+            const rows = vendasTbody ? vendasTbody.querySelectorAll('tr') : [];
+            
+            rows.forEach(row => {
+                let show = true;
+                
+                if (statusFilter) {
+                    const statusCell = row.querySelector('.venda-status');
+                    if (!statusCell || !statusCell.classList.contains(`status-${statusFilter}`)) {
+                        show = false;
+                    }
+                }
+                
+                if (pagamentoFilter && show) {
+                    const pagamentoCell = row.querySelector('.venda-pagamento');
+                    if (!pagamentoCell || !pagamentoCell.classList.contains(`pagamento-${pagamentoFilter}`)) {
+                        show = false;
+                    }
+                }
+                
+                row.style.display = show ? '' : 'none';
+            });
+        }
+
+        // Global action functions for vendas
+        let vendaParaCancelar = null;
+
+        window.visualizarVenda = function(vendaId) {
+            const venda = currentVendasData.find(v => v.id === vendaId);
+            if (!venda) return;
+            
+            const detalhesContent = document.getElementById('venda-detalhes-content');
+            if (!detalhesContent) return;
+            
+            detalhesContent.innerHTML = `
+                <div class="detalhes-header">
+                    <h4>Venda ${venda.id}</h4>
+                    <span class="venda-status status-${venda.status}">${venda.status}</span>
+                </div>
+                
+                <div class="detalhes-info">
+                    <div class="info-group">
+                        <h5>Cliente</h5>
+                        <p><strong>${venda.cliente.nome}</strong></p>
+                        <p>CPF: ${venda.cliente.cpf}</p>
+                    </div>
+                    <div class="info-group">
+                        <h5>Venda</h5>
+                        <p>Data: ${formatDateTime(venda.data)}</p>
+                        <p>Operador: ${venda.operador}</p>
+                        <p>Pagamento: ${getFormaPagamentoLabel(venda.formaPagamento)}</p>
+                    </div>
+                </div>
+                
+                <div class="produtos-venda-detalhes">
+                    <h5>Produtos</h5>
+                    ${venda.produtos.map(produto => `
+                        <div class="produto-venda-item">
+                            <div class="produto-venda-info">
+                                <div class="produto-venda-nome">${produto.nome}</div>
+                                <div class="produto-venda-sku">${produto.sku}</div>
+                            </div>
+                            <div>${produto.quantidade}x</div>
+                            <div>R$ ${produto.preco.toFixed(2)}</div>
+                            <div><strong>R$ ${(produto.preco * produto.quantidade).toFixed(2)}</strong></div>
+                        </div>
+                    `).join('')}
+                </div>
+                
+                <div class="totais-detalhes">
+                    <div class="total-linha">
+                        <span>Subtotal:</span>
+                        <span>R$ ${venda.subtotal.toFixed(2)}</span>
+                    </div>
+                    ${venda.desconto > 0 ? `
+                        <div class="total-linha">
+                            <span>Desconto:</span>
+                            <span>-R$ ${venda.desconto.toFixed(2)}</span>
+                        </div>
+                    ` : ''}
+                    <div class="total-linha final">
+                        <span>Total:</span>
+                        <span>R$ ${venda.total.toFixed(2)}</span>
+                    </div>
+                    <div class="total-linha">
+                        <span>Cashback Gerado:</span>
+                        <span>R$ ${venda.cashback.toFixed(2)}</span>
+                    </div>
+                </div>
+                
+                ${venda.status === 'cancelada' ? `
+                    <div class="cancelamento-info" style="background: #fee2e2; padding: 16px; border-radius: 8px; margin-top: 20px;">
+                        <h5 style="color: #dc2626; margin-bottom: 8px;">Venda Cancelada</h5>
+                        <p style="color: #991b1b;">${venda.motivoCancelamento || 'Sem motivo informado'}</p>
+                    </div>
+                ` : ''}
+            `;
+            
+            const detalhesModal = document.getElementById('detalhes-venda-modal');
+            if (detalhesModal) {
+                detalhesModal.classList.add('active');
+                document.body.style.overflow = 'hidden';
+            }
+        };
+
+        window.editarVenda = function(vendaId) {
+            alert(`Editar venda ${vendaId} - Funcionalidade em desenvolvimento`);
+        };
+
+        window.cancelarVenda = function(vendaId) {
+            const venda = currentVendasData.find(v => v.id === vendaId);
+            if (!venda || venda.status === 'cancelada') return;
+            
+            vendaParaCancelar = venda;
+            
+            // Update cancellation modal
+            const resumo = document.getElementById('cancelar-venda-resumo');
+            if (resumo) {
+                resumo.innerHTML = `
+                    <h5>Venda ${venda.id}</h5>
+                    <p><strong>Cliente:</strong> ${venda.cliente.nome}</p>
+                    <p><strong>Data:</strong> ${formatDateTime(venda.data)}</p>
+                    <p><strong>Total:</strong> R$ ${venda.total.toFixed(2)}</p>
+                    <p><strong>Cashback:</strong> R$ ${venda.cashback.toFixed(2)}</p>
+                `;
+            }
+            
+            const cancelarModal = document.getElementById('cancelar-venda-modal');
+            if (cancelarModal) {
+                cancelarModal.classList.add('active');
+                document.body.style.overflow = 'hidden';
+            }
+        };
+
+        // Modal controls for vendas
+        const detalhesVendaModal = document.getElementById('detalhes-venda-modal');
+        const closeDetalhesVenda = document.getElementById('close-detalhes-venda');
+        const detalhesVendaOverlay = document.getElementById('detalhes-venda-overlay');
+
+        const cancelarVendaModal = document.getElementById('cancelar-venda-modal');
+        const closeCancelarVenda = document.getElementById('close-cancelar-venda');
+        const cancelarVendaOverlay = document.getElementById('cancelar-venda-overlay');
+        const cancelarCancelamento = document.getElementById('cancelar-cancelamento');
+        const confirmarCancelamento = document.getElementById('confirmar-cancelamento');
+
+        // Close modal functions
+        function closeDetalhesVendaModal() {
+            if (detalhesVendaModal) {
+                detalhesVendaModal.classList.remove('active');
+                document.body.style.overflow = 'auto';
+            }
+        }
+
+        function closeCancelarVendaModal() {
+            if (cancelarVendaModal) {
+                cancelarVendaModal.classList.remove('active');
+                document.body.style.overflow = 'auto';
+            }
+            const motivoCancelamento = document.getElementById('motivo-cancelamento');
+            if (motivoCancelamento) {
+                motivoCancelamento.value = '';
+            }
+            vendaParaCancelar = null;
+        }
+
+        // Event listeners for vendas modals
+        if (closeDetalhesVenda) closeDetalhesVenda.addEventListener('click', closeDetalhesVendaModal);
+        if (detalhesVendaOverlay) detalhesVendaOverlay.addEventListener('click', closeDetalhesVendaModal);
+
+        if (closeCancelarVenda) closeCancelarVenda.addEventListener('click', closeCancelarVendaModal);
+        if (cancelarVendaOverlay) cancelarVendaOverlay.addEventListener('click', closeCancelarVendaModal);
+        if (cancelarCancelamento) cancelarCancelamento.addEventListener('click', closeCancelarVendaModal);
+
+        // Confirm cancellation
+        if (confirmarCancelamento) {
+            confirmarCancelamento.addEventListener('click', () => {
+                const motivo = document.getElementById('motivo-cancelamento');
+                const motivoValue = motivo ? motivo.value.trim() : '';
+                
+                if (!motivoValue) {
+                    alert('Por favor, informe o motivo do cancelamento.');
+                    return;
+                }
+                
+                if (!vendaParaCancelar) return;
+                
+                // Update sale status
+                vendaParaCancelar.status = 'cancelada';
+                vendaParaCancelar.motivoCancelamento = motivoValue;
+                
+                // Refresh display
+                const currentLojaId = selectLojaVendas ? selectLojaVendas.value : null;
+                if (currentLojaId) {
+                    loadVendasDaLoja(currentLojaId);
+                }
+                
+                alert(`Venda ${vendaParaCancelar.id} cancelada com sucesso!`);
+                closeCancelarVendaModal();
+            });
+        }
+
+        // Set default dates (last 30 days)
+        const hoje = new Date();
+        const trintaDiasAtras = new Date(hoje.getTime() - (30 * 24 * 60 * 60 * 1000));
+        
+        const dataInicio = document.getElementById('data-inicio');
+        const dataFim = document.getElementById('data-fim');
+        
+        if (dataInicio) dataInicio.value = trintaDiasAtras.toISOString().split('T')[0];
+        if (dataFim) dataFim.value = hoje.toISOString().split('T')[0];
+
+        // ============================================
+        // RESGATES PAGE FUNCTIONALITY
+        // ============================================
+        
+        const tokenInput = document.getElementById('token-input');
+        const validarTokenBtn = document.getElementById('validar-token-btn');
+        const resgateInfo = document.getElementById('resgate-info');
+        const resgatesProdutos = document.getElementById('resgate-produtos');
+        const produtosResgateGrid = document.getElementById('produtos-resgate-grid');
+        const carrinhoResgate = document.getElementById('carrinho-resgate');
+        const carrinhoItems = document.getElementById('carrinho-items');
+        const resgatesTbody = document.getElementById('resgates-tbody');
+
+        // Sample tokens database
+        const tokensDatabase = {
+            'CB-2025-ABCD1234': {
+                cliente: { 
+                    nome: 'Maria Silva', 
+                    cpf: '123.456.789-01', 
+                    email: 'maria.silva@email.com',
+                    telefone: '(11) 99999-9999'
+                },
+                cashbackDisponivel: 156.75,
+                dataGeracao: '2025-08-20',
+                status: 'ativo'
+            },
+            'CB-2025-EFGH5678': {
+                cliente: { 
+                    nome: 'João Santos', 
+                    cpf: '987.654.321-00', 
+                    email: 'joao.santos@email.com',
+                    telefone: '(11) 88888-8888'
+                },
+                cashbackDisponivel: 89.50,
+                dataGeracao: '2025-08-22',
+                status: 'ativo'
+            },
+            'CB-2025-IJKL9012': {
+                cliente: { 
+                    nome: 'Ana Oliveira', 
+                    cpf: '456.789.123-45', 
+                    email: 'ana.oliveira@email.com',
+                    telefone: '(11) 77777-7777'
+                },
+                cashbackDisponivel: 234.90,
+                dataGeracao: '2025-08-21',
+                status: 'ativo'
+            }
+        };
+
+        // Sample redemption history
+        const historicoResgates = [
+            {
+                id: 'R001',
+                data: '2025-08-24 15:30:00',
+                cliente: { nome: 'Carlos Lima', cpf: '321.654.987-10' },
+                token: 'CB-2025-MNOP3456',
+                produtos: [
+                    { nome: 'Ração Premium Golden', quantidade: 1, preco: 89.90 }
+                ],
+                cashbackUsado: 89.90,
+                valorPago: 0.00,
+                status: 'concluido'
+            },
+            {
+                id: 'R002',
+                data: '2025-08-23 10:15:00',
+                cliente: { nome: 'Lucia Fernandes', cpf: '159.753.486-20' },
+                token: 'CB-2025-QRST7890',
+                produtos: [
+                    { nome: 'Brinquedo Kong Classic', quantidade: 2, preco: 45.50 }
+                ],
+                cashbackUsado: 91.00,
+                valorPago: 0.00,
+                status: 'concluido'
+            }
+        ];
+
+        let currentToken = null;
+        let currentClient = null;
+        let carrinhoResgateItems = [];
+
+        // Token validation
+        if (validarTokenBtn) {
+            validarTokenBtn.addEventListener('click', validarToken);
+        }
+
+        if (tokenInput) {
+            tokenInput.addEventListener('keypress', function(e) {
+                if (e.key === 'Enter') {
+                    validarToken();
+                }
+            });
+
+            // Format token input
+            tokenInput.addEventListener('input', function(e) {
+                let value = e.target.value.replace(/[^A-Z0-9]/g, '');
+                if (value.length > 2) {
+                    value = value.substring(0, 2) + '-' + value.substring(2);
+                }
+                if (value.length > 7) {
+                    value = value.substring(0, 7) + '-' + value.substring(7);
+                }
+                e.target.value = value;
+            });
+        }
+
+        function validarToken() {
+            const token = tokenInput ? tokenInput.value.trim().toUpperCase() : '';
+            
+            if (!token) {
+                alert('Por favor, digite o token de resgate.');
+                return;
+            }
+
+            if (!token.match(/^CB-\d{4}-[A-Z0-9]{8}$/)) {
+                tokenInput.classList.add('invalid');
+                tokenInput.classList.remove('valid');
+                alert('Formato de token inválido. Use o formato: CB-XXXX-XXXXXXXX');
+                return;
+            }
+
+            const tokenData = tokensDatabase[token];
+            if (!tokenData) {
+                tokenInput.classList.add('invalid');
+                tokenInput.classList.remove('valid');
+                alert('Token não encontrado ou inválido.');
+                return;
+            }
+
+            if (tokenData.status !== 'ativo') {
+                alert('Este token já foi utilizado ou está inativo.');
+                return;
+            }
+
+            // Token válido
+            tokenInput.classList.add('valid');
+            tokenInput.classList.remove('invalid');
+            
+            currentToken = token;
+            currentClient = tokenData;
+            
+            mostrarInfoCliente(tokenData);
+            carregarProdutosParaResgate();
+        }
+
+        function mostrarInfoCliente(tokenData) {
+            const clientDetails = document.getElementById('client-details');
+            const cashbackAmount = document.getElementById('cashback-amount');
+            
+            if (clientDetails) {
+                clientDetails.innerHTML = `
+                    <h4>${tokenData.cliente.nome}</h4>
+                    <p>CPF: ${tokenData.cliente.cpf}</p>
+                    <p>Email: ${tokenData.cliente.email}</p>
+                    <p>Token: ${currentToken}</p>
+                `;
+            }
+            
+            if (cashbackAmount) {
+                cashbackAmount.textContent = `R$ ${tokenData.cashbackDisponivel.toFixed(2)}`;
+            }
+            
+            if (resgateInfo) resgateInfo.style.display = 'block';
+            if (resgatesProdutos) resgatesProdutos.style.display = 'block';
+        }
+
+        function carregarProdutosParaResgate() {
+            if (!produtosResgateGrid) return;
+
+            // Use products from the existing catalog
+            const produtosDisponiveis = [
+                { id: 1, nome: 'Ração Premium Golden', sku: 'RAC001', preco: 89.90 },
+                { id: 2, nome: 'Brinquedo Kong Classic', sku: 'BRI002', preco: 45.50 },
+                { id: 3, nome: 'Shampoo Pet Society', sku: 'HIG003', preco: 24.90 },
+                { id: 4, nome: 'Vermífugo Drontal Plus', sku: 'MED001', preco: 32.50 },
+                { id: 5, nome: 'Coleira LED Recarregável', sku: 'ACC001', preco: 65.00 },
+                { id: 6, nome: 'Cama Pet Conforto', sku: 'ACC002', preco: 120.00 }
+            ];
+
+            produtosResgateGrid.innerHTML = produtosDisponiveis.map(produto => `
+                <div class="produto-resgate-card" data-produto-id="${produto.id}">
+                    <div class="produto-resgate-info">
+                        <h4>${produto.nome}</h4>
+                        <div class="produto-resgate-sku">${produto.sku}</div>
+                        <div class="produto-resgate-preco">R$ ${produto.preco.toFixed(2)}</div>
+                    </div>
+                    <div class="produto-quantity-controls">
+                        <button class="quantity-btn" onclick="alterarQuantidadeResgate(${produto.id}, -1)">
+                            <i class="fas fa-minus"></i>
+                        </button>
+                        <span class="quantity-display" id="qty-${produto.id}">0</span>
+                        <button class="quantity-btn" onclick="alterarQuantidadeResgate(${produto.id}, 1)">
+                            <i class="fas fa-plus"></i>
+                        </button>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        // Global function for quantity changes
+        window.alterarQuantidadeResgate = function(produtoId, delta) {
+            const produtosDisponiveis = [
+                { id: 1, nome: 'Ração Premium Golden', sku: 'RAC001', preco: 89.90 },
+                { id: 2, nome: 'Brinquedo Kong Classic', sku: 'BRI002', preco: 45.50 },
+                { id: 3, nome: 'Shampoo Pet Society', sku: 'HIG003', preco: 24.90 },
+                { id: 4, nome: 'Vermífugo Drontal Plus', sku: 'MED001', preco: 32.50 },
+                { id: 5, nome: 'Coleira LED Recarregável', sku: 'ACC001', preco: 65.00 },
+                { id: 6, nome: 'Cama Pet Conforto', sku: 'ACC002', preco: 120.00 }
+            ];
+
+            const produto = produtosDisponiveis.find(p => p.id === produtoId);
+            if (!produto) return;
+
+            const qtyElement = document.getElementById(`qty-${produtoId}`);
+            if (!qtyElement) return;
+
+            let currentQty = parseInt(qtyElement.textContent) || 0;
+            let newQty = Math.max(0, currentQty + delta);
+
+            qtyElement.textContent = newQty;
+
+            // Update cart
+            const existingItemIndex = carrinhoResgateItems.findIndex(item => item.id === produtoId);
+            
+            if (newQty === 0) {
+                if (existingItemIndex > -1) {
+                    carrinhoResgateItems.splice(existingItemIndex, 1);
+                }
+                document.querySelector(`[data-produto-id="${produtoId}"]`).classList.remove('selected');
+            } else {
+                if (existingItemIndex > -1) {
+                    carrinhoResgateItems[existingItemIndex].quantidade = newQty;
+                } else {
+                    carrinhoResgateItems.push({
+                        id: produtoId,
+                        nome: produto.nome,
+                        sku: produto.sku,
+                        preco: produto.preco,
+                        quantidade: newQty
+                    });
+                }
+                document.querySelector(`[data-produto-id="${produtoId}"]`).classList.add('selected');
+            }
+
+            atualizarCarrinhoResgate();
+        };
+
+        function atualizarCarrinhoResgate() {
+            if (carrinhoResgateItems.length === 0) {
+                if (carrinhoResgate) carrinhoResgate.style.display = 'none';
+                return;
+            }
+
+            if (carrinhoResgate) carrinhoResgate.style.display = 'block';
+            
+            // Update items display
+            if (carrinhoItems) {
+                carrinhoItems.innerHTML = carrinhoResgateItems.map(item => `
+                    <div class="carrinho-item">
+                        <div class="item-info">
+                            <div class="item-nome">${item.nome}</div>
+                            <div class="item-sku">${item.sku}</div>
+                        </div>
+                        <div class="item-quantidade">${item.quantidade}x</div>
+                        <div class="item-total">R$ ${(item.preco * item.quantidade).toFixed(2)}</div>
+                    </div>
+                `).join('');
+            }
+
+            // Update totals
+            const totalProdutos = carrinhoResgateItems.reduce((sum, item) => sum + (item.preco * item.quantidade), 0);
+            const cashbackDisponivel = currentClient ? currentClient.cashbackDisponivel : 0;
+            const valorAPagar = Math.max(0, totalProdutos - cashbackDisponivel);
+
+            const totalProdutosElement = document.getElementById('total-produtos-resgate');
+            const cashbackDisponivelElement = document.getElementById('cashback-disponivel-carrinho');
+            const valorAPagarElement = document.getElementById('valor-a-pagar');
+
+            if (totalProdutosElement) totalProdutosElement.textContent = `R$ ${totalProdutos.toFixed(2)}`;
+            if (cashbackDisponivelElement) cashbackDisponivelElement.textContent = `R$ ${cashbackDisponivel.toFixed(2)}`;
+            if (valorAPagarElement) {
+                valorAPagarElement.textContent = `R$ ${valorAPagar.toFixed(2)}`;
+                valorAPagarElement.style.color = valorAPagar > 0 ? '#dc2626' : '#059669';
+            }
+        }
+
+        // Cart actions
+        const limparCarrinho = document.getElementById('limpar-carrinho');
+        const cancelarResgate = document.getElementById('cancelar-resgate');
+        const finalizarResgate = document.getElementById('finalizar-resgate');
+
+        if (limparCarrinho) {
+            limparCarrinho.addEventListener('click', function() {
+                carrinhoResgateItems = [];
+                // Reset all quantities
+                document.querySelectorAll('.quantity-display').forEach(el => {
+                    el.textContent = '0';
+                });
+                document.querySelectorAll('.produto-resgate-card').forEach(el => {
+                    el.classList.remove('selected');
+                });
+                atualizarCarrinhoResgate();
+            });
+        }
+
+        if (cancelarResgate) {
+            cancelarResgate.addEventListener('click', function() {
+                if (confirm('Tem certeza que deseja cancelar este resgate?')) {
+                    resetarResgate();
+                }
+            });
+        }
+
+        if (finalizarResgate) {
+            finalizarResgate.addEventListener('click', function() {
+                if (carrinhoResgateItems.length === 0) {
+                    alert('Adicione pelo menos um produto ao carrinho.');
+                    return;
+                }
+
+                const totalProdutos = carrinhoResgateItems.reduce((sum, item) => sum + (item.preco * item.quantidade), 0);
+                const cashbackDisponivel = currentClient.cashbackDisponivel;
+                const cashbackUsado = Math.min(totalProdutos, cashbackDisponivel);
+                const valorAPagar = Math.max(0, totalProdutos - cashbackDisponivel);
+
+                const confirmMessage = `
+Confirmar Resgate:
+• Total dos produtos: R$ ${totalProdutos.toFixed(2)}
+• Cashback usado: R$ ${cashbackUsado.toFixed(2)}
+• Valor a pagar: R$ ${valorAPagar.toFixed(2)}
+• Cliente: ${currentClient.cliente.nome}
+
+Deseja finalizar o resgate?`;
+
+                if (confirm(confirmMessage)) {
+                    // Generate resgate ID
+                    const resgateId = 'R' + String(historicoResgates.length + 1).padStart(3, '0');
+                    
+                    // Add to history
+                    historicoResgates.unshift({
+                        id: resgateId,
+                        data: new Date().toISOString(),
+                        cliente: currentClient.cliente,
+                        token: currentToken,
+                        produtos: [...carrinhoResgateItems],
+                        cashbackUsado: cashbackUsado,
+                        valorPago: valorAPagar,
+                        status: 'concluido'
+                    });
+
+                    // Update token status (simulate)
+                    if (tokensDatabase[currentToken]) {
+                        tokensDatabase[currentToken].cashbackDisponivel -= cashbackUsado;
+                        if (tokensDatabase[currentToken].cashbackDisponivel <= 0) {
+                            tokensDatabase[currentToken].status = 'usado';
+                        }
+                    }
+
+                    alert(`Resgate finalizado com sucesso!\nID: ${resgateId}\nCashback usado: R$ ${cashbackUsado.toFixed(2)}`);
+                    
+                    carregarHistoricoResgates();
+                    resetarResgate();
+                }
+            });
+        }
+
+        function resetarResgate() {
+            currentToken = null;
+            currentClient = null;
+            carrinhoResgateItems = [];
+            
+            if (tokenInput) {
+                tokenInput.value = '';
+                tokenInput.classList.remove('valid', 'invalid');
+            }
+            
+            if (resgateInfo) resgateInfo.style.display = 'none';
+            if (resgatesProdutos) resgatesProdutos.style.display = 'none';
+            if (carrinhoResgate) carrinhoResgate.style.display = 'none';
+            
+            document.querySelectorAll('.quantity-display').forEach(el => {
+                el.textContent = '0';
+            });
+            document.querySelectorAll('.produto-resgate-card').forEach(el => {
+                el.classList.remove('selected');
+            });
+        }
+
+        // Load redemption history
+        function carregarHistoricoResgates() {
+            if (!resgatesTbody) return;
+
+            if (historicoResgates.length === 0) {
+                resgatesTbody.innerHTML = '';
+                const emptyResgates = document.getElementById('empty-resgates');
+                if (emptyResgates) emptyResgates.style.display = 'flex';
+                return;
+            }
+
+            const emptyResgates = document.getElementById('empty-resgates');
+            if (emptyResgates) emptyResgates.style.display = 'none';
+
+            resgatesTbody.innerHTML = historicoResgates.map(resgate => `
+                <tr>
+                    <td><span class="resgate-id">${resgate.id}</span></td>
+                    <td><span class="venda-data">${formatDateTime(resgate.data)}</span></td>
+                    <td><span class="venda-cliente">${resgate.cliente.nome}</span></td>
+                    <td><span class="resgate-token">${resgate.token}</span></td>
+                    <td><span class="venda-itens">${resgate.produtos.length} itens</span></td>
+                    <td><span class="resgate-cashback">R$ ${resgate.cashbackUsado.toFixed(2)}</span></td>
+                    <td><span class="resgate-status status-${resgate.status}">${resgate.status}</span></td>
+                    <td>
+                        <div class="venda-actions">
+                            <button class="view-btn" onclick="visualizarResgate('${resgate.id}')" title="Ver detalhes">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                        </div>
+                    </td>
+                </tr>
+            `).join('');
+        }
+
+        // Global function to view redemption details
+        window.visualizarResgate = function(resgateId) {
+            const resgate = historicoResgates.find(r => r.id === resgateId);
+            if (!resgate) return;
+            
+            const detalhesContent = document.getElementById('resgate-detalhes-content');
+            if (!detalhesContent) return;
+            
+            detalhesContent.innerHTML = `
+                <div class="detalhes-header">
+                    <h4>Resgate ${resgate.id}</h4>
+                    <span class="resgate-status status-${resgate.status}">${resgate.status}</span>
+                </div>
+                
+                <div class="detalhes-info">
+                    <div class="info-group">
+                        <h5>Cliente</h5>
+                        <p><strong>${resgate.cliente.nome}</strong></p>
+                        <p>CPF: ${resgate.cliente.cpf}</p>
+                    </div>
+                    <div class="info-group">
+                        <h5>Resgate</h5>
+                        <p>Data: ${formatDateTime(resgate.data)}</p>
+                        <p>Token: ${resgate.token}</p>
+                    </div>
+                </div>
+                
+                <div class="produtos-venda-detalhes">
+                    <h5>Produtos Resgatados</h5>
+                    ${resgate.produtos.map(produto => `
+                        <div class="produto-venda-item">
+                            <div class="produto-venda-info">
+                                <div class="produto-venda-nome">${produto.nome}</div>
+                                <div class="produto-venda-sku">${produto.sku}</div>
+                            </div>
+                            <div>${produto.quantidade}x</div>
+                            <div>R$ ${produto.preco.toFixed(2)}</div>
+                            <div><strong>R$ ${(produto.preco * produto.quantidade).toFixed(2)}</strong></div>
+                        </div>
+                    `).join('')}
+                </div>
+                
+                <div class="totais-detalhes">
+                    <div class="total-linha">
+                        <span>Total dos Produtos:</span>
+                        <span>R$ ${resgate.produtos.reduce((sum, p) => sum + (p.preco * p.quantidade), 0).toFixed(2)}</span>
+                    </div>
+                    <div class="total-linha">
+                        <span>Cashback Usado:</span>
+                        <span>R$ ${resgate.cashbackUsado.toFixed(2)}</span>
+                    </div>
+                    <div class="total-linha final">
+                        <span>Valor Pago:</span>
+                        <span>R$ ${resgate.valorPago.toFixed(2)}</span>
+                    </div>
+                </div>
+            `;
+            
+            const detalhesModal = document.getElementById('detalhes-resgate-modal');
+            if (detalhesModal) {
+                detalhesModal.classList.add('active');
+                document.body.style.overflow = 'hidden';
+            }
+        };
+
+        // Modal controls for resgates
+        const detalhesResgateModal = document.getElementById('detalhes-resgate-modal');
+        const closeDetalhesResgate = document.getElementById('close-detalhes-resgate');
+        const detalhesResgateOverlay = document.getElementById('detalhes-resgate-overlay');
+
+        function closeDetalhesResgateModal() {
+            if (detalhesResgateModal) {
+                detalhesResgateModal.classList.remove('active');
+                document.body.style.overflow = 'auto';
+            }
+        }
+
+        if (closeDetalhesResgate) closeDetalhesResgate.addEventListener('click', closeDetalhesResgateModal);
+        if (detalhesResgateOverlay) detalhesResgateOverlay.addEventListener('click', closeDetalhesResgateModal);
+
+        // Load initial data
+        carregarHistoricoResgates();
+
+        // Search functionality for products
+        const searchProdutosResgate = document.getElementById('search-produtos-resgate');
+        if (searchProdutosResgate) {
+            searchProdutosResgate.addEventListener('input', function(e) {
+                const searchTerm = e.target.value.toLowerCase();
+                const cards = document.querySelectorAll('.produto-resgate-card');
+                
+                cards.forEach(card => {
+                    const text = card.textContent.toLowerCase();
+                    card.style.display = text.includes(searchTerm) ? '' : 'none';
+                });
+            });
+        }
+
+        // New resgate button (reset current state)
+        const novoResgateBtn = document.getElementById('novo-resgate-btn');
+        if (novoResgateBtn) {
+            novoResgateBtn.addEventListener('click', function() {
+                resetarResgate();
+                if (tokenInput) tokenInput.focus();
+            });
+        }
+    </script>
+</body>
+</html>
